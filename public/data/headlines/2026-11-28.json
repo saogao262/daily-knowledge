@@ -1,0 +1,339 @@
+{
+  "date": "2026-11-28",
+  "generatedAt": "2026-11-28T18:43:05.379Z",
+  "sources": [
+    {
+      "id": "npr",
+      "ok": true,
+      "items": 14
+    },
+    {
+      "id": "nyt",
+      "ok": true,
+      "items": 42
+    },
+    {
+      "id": "economist",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "id": "bbc",
+      "ok": true,
+      "items": 28
+    },
+    {
+      "id": "hill",
+      "ok": true,
+      "items": 22
+    },
+    {
+      "id": "csm",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "id": "fox",
+      "ok": true,
+      "items": 24
+    },
+    {
+      "id": "examiner",
+      "ok": true,
+      "items": 15
+    }
+  ],
+  "world": [
+    {
+      "id": "1yoidji",
+      "section": "world",
+      "headline": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+          "paywall": false,
+          "publishedAt": "2026-11-28T11:32:37.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+          "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-11-28T14:10:01.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Explosion near Afghan school kills at least 10, injures 110 as children rushed to hospital",
+          "url": "https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital",
+          "paywall": false,
+          "publishedAt": "2026-11-28T15:25:06.000Z"
+        }
+      ]
+    },
+    {
+      "id": "ooa0h8",
+      "section": "world",
+      "headline": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Quebec Can Keep Its Ban on Religious Symbols, Canada’s Top Court Rules",
+          "url": "https://www.nytimes.com/2026/11/27/world/canada/canada-supreme-court-quebec-religion-bill-21.html",
+          "paywall": true,
+          "publishedAt": "2026-11-27T21:17:12.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-11-27T16:53:46.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Canadian Supreme Court largely upholds Quebec’s ban on religious symbols for public sector workers",
+          "url": "https://www.washingtonexaminer.com/news/world/4816704/canada-supreme-court-upholds-quebec-ban-religious-symbols-public-workers/",
+          "paywall": false,
+          "publishedAt": "2026-11-27T22:49:45.000Z"
+        }
+      ]
+    },
+    {
+      "id": "luuyh6",
+      "section": "world",
+      "headline": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
+          "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-11-27T18:00:40.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: 'He's an aggressor and a killer'",
+          "url": "https://www.foxnews.com/world/zelenskyy-compares-putin-hitler-trump-pushes-end-ukraine-war-aggressor-killer",
+          "paywall": false,
+          "publishedAt": "2026-11-28T13:19:17.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Zelensky chides Trump-Putin friendship as ‘strange’",
+          "url": "https://www.washingtonexaminer.com/news/world/4816476/zelensky-trump-putin-friendship-russia-ukraine-war/",
+          "paywall": false,
+          "publishedAt": "2026-11-27T15:54:09.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1xrpea4",
+      "section": "world",
+      "headline": "Military says it disabled vessel that 'attempted to run the U.S. naval blockade' against Iran",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Military says it disabled vessel that 'attempted to run the U.S. naval blockade' against Iran",
+          "url": "https://thehill.com/policy/defense/6245428-us-naval-blockade-iran-ship-disabled/",
+          "paywall": false,
+          "publishedAt": "2026-11-27T17:39:02.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "US military disables tanker ship attempting to slip through Iran blockade on Thanksgiving Day",
+          "url": "https://www.foxnews.com/world/us-military-disables-tanker-ship-attempting-slip-through-iran-blockade-thanksgiving-day",
+          "paywall": false,
+          "publishedAt": "2026-11-27T18:48:07.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "US strikes commercial ship in Gulf of Oman for attempting to run naval blockade after leaving Iran",
+          "url": "https://www.washingtonexaminer.com/news/world/4816605/us-strikes-commercial-ship-gulf-of-oman/",
+          "paywall": false,
+          "publishedAt": "2026-11-27T20:18:41.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1322jxi",
+      "section": "world",
+      "headline": "Argentina's bid to stop Falklands oil drilling rejected",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Argentina Ramps Up Its Claim to the Falklands. Here’s What to Know.",
+          "url": "https://www.nytimes.com/article/falkland-islands-trump-uk-argentina-malvinas.html",
+          "paywall": true,
+          "publishedAt": "2026-11-28T15:45:00.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Argentina's bid to stop Falklands oil drilling rejected",
+          "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-11-28T18:01:05.000Z"
+        }
+      ]
+    }
+  ],
+  "us": [
+    {
+      "id": "y5lqpj",
+      "section": "us",
+      "headline": "Two American Airlines planes clip wings before takeoff at Reagan airport",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "2 American Airlines Jets Clip Wings at Reagan Airport",
+          "url": "https://www.nytimes.com/2026/11/27/us/wings-clipped-american-reagan-airport.html",
+          "paywall": true,
+          "publishedAt": "2026-11-28T02:55:37.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Two American Airlines planes clip wings before takeoff at Reagan airport",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-11-28T01:31:28.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "American Airlines planes clip wings during busy holiday travel weekend at Reagan National in DC",
+          "url": "https://www.foxnews.com/us/american-airlines-planes-clip-wings-busy-holiday-travel-weekend-reagan-national-dc",
+          "paywall": false,
+          "publishedAt": "2026-11-28T01:31:43.000Z"
+        }
+      ]
+    },
+    {
+      "id": "z6esgz",
+      "section": "us",
+      "headline": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels",
+          "url": "https://www.npr.org/2026/11/27/g-s1-156004/up-first-newsletter-thanksgiving-storm-black-friday-shopping-asylum-supreme-court",
+          "paywall": false,
+          "publishedAt": "2026-11-27T11:59:02.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Thanksgiving Storm Outages Ease, but Many on East Coast Remain Without Power",
+          "url": "https://www.nytimes.com/2026/11/27/us/thanksgiving-weather-east-coast-storm.html",
+          "paywall": true,
+          "publishedAt": "2026-11-28T02:11:55.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
+          "url": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-11-28T01:55:33.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1k2cvt6",
+      "section": "us",
+      "headline": "No drinking water contamination detected after Iowa lead detonation: EPA",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
+          "paywall": false,
+          "publishedAt": "2026-11-28T17:32:26.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "No drinking water contamination detected after Iowa lead detonation: EPA",
+          "url": "https://thehill.com/policy/energy-environment/6245987-epa-finds-no-water-lead/",
+          "paywall": false,
+          "publishedAt": "2026-11-28T14:41:11.000Z"
+        }
+      ]
+    }
+  ]
+}
