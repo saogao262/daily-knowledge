@@ -1,0 +1,368 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T19:02:12.143Z",
+  "sources": [
+    {
+      "id": "npr",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "id": "nyt",
+      "ok": true,
+      "items": 36
+    },
+    {
+      "id": "economist",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "id": "bbc",
+      "ok": true,
+      "items": 25
+    },
+    {
+      "id": "hill",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "id": "csm",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "id": "fox",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "id": "examiner",
+      "ok": true,
+      "items": 18
+    }
+  ],
+  "world": [
+    {
+      "id": "1u97cpe",
+      "section": "world",
+      "headline": "Netanyahu, Eisenkot meet to discuss unity government",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+          "paywall": false,
+          "publishedAt": "2026-11-29T11:46:08.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
+          "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
+          "paywall": true,
+          "publishedAt": "2026-11-29T18:03:31.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Netanyahu, Eisenkot meet to discuss unity government",
+          "url": "https://thehill.com/policy/international/6246485-netanyahu-eisenkot-unity-gov-offer/",
+          "paywall": false,
+          "publishedAt": "2026-11-29T13:02:28.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Netanyahu's push for unity government collapses in Israel",
+          "url": "https://www.foxnews.com/world/netanyahu-push-unity-government-collapses-israel",
+          "paywall": false,
+          "publishedAt": "2026-11-29T17:22:39.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Netanyahu and Eisenkot hold unity government talks in hopes of breaking deadlock",
+          "url": "https://www.washingtonexaminer.com/news/world/4817076/netanyahu-eisenkot-unity-government-talks/",
+          "paywall": false,
+          "publishedAt": "2026-11-29T14:48:35.000Z"
+        }
+      ]
+    },
+    {
+      "id": "9f78g5",
+      "section": "world",
+      "headline": "Why Spain's election is so important",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Why Spain's upcoming election matters to the world",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
+          "paywall": false,
+          "publishedAt": "2026-11-28T22:31:17.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Live Updates: Spain Votes in Snap Election That Could Topple Sánchez",
+          "url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results",
+          "paywall": true,
+          "publishedAt": "2026-11-29T18:53:33.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Why Spain's election is so important",
+          "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-11-29T08:41:47.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Spain's right eyes election victory to end Socialist PM Sánchez's eight-year rule",
+          "url": "https://www.foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule",
+          "paywall": false,
+          "publishedAt": "2026-11-29T11:11:54.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1yoidji",
+      "section": "world",
+      "headline": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+          "paywall": false,
+          "publishedAt": "2026-11-28T11:32:37.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+          "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-11-28T14:10:01.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Explosion near Afghan school kills at least 10, injures 110; children rushed to hospital",
+          "url": "https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital",
+          "paywall": false,
+          "publishedAt": "2026-11-28T15:25:06.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+          "url": "https://www.washingtonexaminer.com/news/world/4816936/afghanistan-middle-school-explosion/",
+          "paywall": false,
+          "publishedAt": "2026-11-28T18:42:38.000Z"
+        }
+      ]
+    },
+    {
+      "id": "19375bn",
+      "section": "world",
+      "headline": "The Beach Boys co-founder Mike Love dies aged 85",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "The Beach Boys co-founder Mike Love dies aged 85",
+          "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-11-29T10:50:34.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ dead at 85",
+          "url": "https://www.washingtonexaminer.com/news/entertainment/4817099/mike-love-beach-boys-california-girls-dead/",
+          "paywall": false,
+          "publishedAt": "2026-11-29T16:19:06.000Z"
+        }
+      ]
+    },
+    {
+      "id": "ard18k",
+      "section": "world",
+      "headline": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
+          "url": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
+          "paywall": true,
+          "publishedAt": "2026-11-28T15:39:19.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+          "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-11-29T02:17:31.000Z"
+        }
+      ]
+    }
+  ],
+  "us": [
+    {
+      "id": "w14dr3",
+      "section": "us",
+      "headline": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Dozens of Aftershocks Strike After Earthquake Offshore Near Los Angeles",
+          "url": "https://www.nytimes.com/2026/11/28/us/los-angeles-earthquake-california.html",
+          "paywall": true,
+          "publishedAt": "2026-11-29T15:29:16.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+          "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-11-29T02:00:28.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush",
+          "url": "https://www.foxnews.com/us/los-angeles-residents-travelers-react-5-0-magnitude-earthquake-near-lax-amid-post-thanksgiving-rush",
+          "paywall": false,
+          "publishedAt": "2026-11-28T21:23:30.000Z"
+        }
+      ]
+    },
+    {
+      "id": "3yy5ld",
+      "section": "us",
+      "headline": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
+          "paywall": false,
+          "publishedAt": "2026-11-28T17:32:26.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-11-28T21:24:22.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "EPA releases latest test results after Iowa detonation, says no rise in lead levels in water",
+          "url": "https://www.foxnews.com/us/epa-releases-latest-test-results-after-iowa-detonation-says-no-rise-lead-levels-water",
+          "paywall": false,
+          "publishedAt": "2026-11-29T12:56:40.000Z"
+        }
+      ]
+    },
+    {
+      "id": "g3d04v",
+      "section": "us",
+      "headline": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
+          "paywall": false,
+          "publishedAt": "2026-11-28T22:30:32.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+          "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-11-28T19:54:16.000Z"
+        }
+      ]
+    }
+  ]
+}
