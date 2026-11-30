@@ -1,0 +1,453 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T23:57:08.902Z",
+  "sources": [
+    {
+      "id": "npr",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "id": "nyt",
+      "ok": true,
+      "items": 54
+    },
+    {
+      "id": "economist",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "bbc",
+      "ok": true,
+      "items": 43
+    },
+    {
+      "id": "hill",
+      "ok": true,
+      "items": 25
+    },
+    {
+      "id": "csm",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "id": "fox",
+      "ok": true,
+      "items": 32
+    },
+    {
+      "id": "examiner",
+      "ok": true,
+      "items": 20
+    }
+  ],
+  "world": [
+    {
+      "id": "1f4azx2",
+      "section": "world",
+      "headline": "What Spain's election means for Europe",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
+          "paywall": false,
+          "publishedAt": "2026-11-30T12:20:11.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief",
+          "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
+          "paywall": true,
+          "publishedAt": "2026-11-30T22:51:09.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "What Spain's election means for Europe",
+          "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-11-30T19:23:04.000Z"
+        },
+        {
+          "sourceId": "csm",
+          "name": "The Christian Science Monitor",
+          "leaning": "center",
+          "headline": "With Vox as kingmaker, Spain’s government set for pivot to far right",
+          "url": "https://www.csmonitor.com/World/Europe/2026/1130/spain-election-vox-far-right-socialists-sanchez-popular-party?icid=rss",
+          "paywall": false,
+          "publishedAt": "2026-11-30T18:45:19.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Trump cheers Pedro Sánchez's loss in Spain national election",
+          "url": "https://thehill.com/policy/international/6247975-donald-trump-pedro-sanchez-spanish-prime-minister-election-loss/",
+          "paywall": false,
+          "publishedAt": "2026-11-30T12:50:29.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Spain's shift to the right sets the stage for Europe's 2027 election battles",
+          "url": "https://www.foxnews.com/world/spains-shift-right-sets-stage-europes-2027-election-battles",
+          "paywall": false,
+          "publishedAt": "2026-11-30T17:27:52.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1o8w5ho",
+      "section": "world",
+      "headline": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Former President Duterte of Philippines Pleads Not Guilty at ICC Trial: What to Know",
+          "url": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
+          "paywall": true,
+          "publishedAt": "2026-11-30T17:42:57.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+          "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-11-30T17:12:42.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Former Philippine President Rodrigo Duterte pleads not guilty to ICC charges of crimes against humanity",
+          "url": "https://www.washingtonexaminer.com/news/world/4817367/rodrigo-duterte-philippines-pleads-not-guilty-icc/",
+          "paywall": false,
+          "publishedAt": "2026-11-30T16:12:48.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1u97cpe",
+      "section": "world",
+      "headline": "Netanyahu, Eisenkot meet to discuss unity government",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
+          "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
+          "paywall": true,
+          "publishedAt": "2026-11-29T18:03:32.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Netanyahu, Eisenkot meet to discuss unity government",
+          "url": "https://thehill.com/policy/international/6246485-netanyahu-eisenkot-unity-gov-offer/",
+          "paywall": false,
+          "publishedAt": "2026-11-29T13:02:28.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Netanyahu's push for unity government collapses in Israel",
+          "url": "https://www.foxnews.com/world/netanyahu-push-unity-government-collapses-israel",
+          "paywall": false,
+          "publishedAt": "2026-11-29T17:22:39.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1ypichb",
+      "section": "world",
+      "headline": "Israel greenlights 'initial pilot' of foreign peacekeepers in Gaza",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "csm",
+          "name": "The Christian Science Monitor",
+          "leaning": "center",
+          "headline": "Under US pressure, Israel approves multinational forces for Gaza",
+          "url": "https://www.csmonitor.com/World/Middle-East/2026/1130/gaza-isf-israel-peace-security-hamas?icid=rss",
+          "paywall": false,
+          "publishedAt": "2026-11-30T22:32:15.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Israel greenlights 'initial pilot' of foreign peacekeepers in Gaza",
+          "url": "https://thehill.com/policy/defense/6249506-trump-peace-plan-gaza-security/",
+          "paywall": false,
+          "publishedAt": "2026-11-30T21:08:55.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Israel greenlights troop deployment to disarm Hamas in major step for Trump Gaza plan",
+          "url": "https://www.foxnews.com/world/israel-greenlights-troop-deployment-disarm-hamas-major-step-trump-gaza-plan",
+          "paywall": false,
+          "publishedAt": "2026-11-30T02:06:35.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Israeli Cabinet approves deployment of multinational peacekeeping force in Gaza",
+          "url": "https://www.washingtonexaminer.com/news/world/4817605/israel-international-stabilization-force-approve-gaza-deployment/",
+          "paywall": false,
+          "publishedAt": "2026-11-30T18:34:26.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1eltz52",
+      "section": "world",
+      "headline": "Kim Jong Un to visit China, says state media",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+          "paywall": false,
+          "publishedAt": "2026-11-30T08:40:34.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "North Korean Leader Kim Jong Un to Visit China",
+          "url": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html",
+          "paywall": true,
+          "publishedAt": "2026-11-30T22:42:27.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Kim Jong Un to visit China, says state media",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-11-30T22:11:04.000Z"
+        }
+      ]
+    }
+  ],
+  "us": [
+    {
+      "id": "t589do",
+      "section": "us",
+      "headline": "US judge pauses planned firing squad execution of Fort Hood attacker",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Judge allows request to postpone Fort Hood shooter Nidal Hasan's execution",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6058085/judge-allows-request-to-postpone-fort-hood-shooter-nidal-hasans-execution",
+          "paywall": false,
+          "publishedAt": "2026-11-30T23:47:20.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Judge Delays Execution of Fort Hood Shooter",
+          "url": "https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html",
+          "paywall": true,
+          "publishedAt": "2026-11-30T23:41:03.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "US judge pauses planned firing squad execution of Fort Hood attacker",
+          "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-11-30T23:14:01.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Judge grants stay of execution for Nidal Hasan, setting deadline for federal habeas petition",
+          "url": "https://www.foxnews.com/us/michael-ruiz-fort-hood-gunman-revives-rejected-taliban-defense-days-left-scheduled-execution",
+          "paywall": false,
+          "publishedAt": "2026-11-30T15:52:34.000Z"
+        }
+      ]
+    },
+    {
+      "id": "18j9ikr",
+      "section": "us",
+      "headline": "Pregnant inmate who took police vehicle recaptured in New Mexico",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Pregnant New Mexico Inmate Arrested Days After Escape From Whataburger Parking Lot",
+          "url": "https://www.nytimes.com/2026/11/30/us/pregnant-inmate-captured-new-mexico.html",
+          "paywall": true,
+          "publishedAt": "2026-11-30T20:43:33.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Pregnant inmate who took police vehicle recaptured in New Mexico",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-11-30T12:15:33.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "New Mexico State Police nab pregnant inmate on the run for days after allegedly hijacking corrections vehicle",
+          "url": "https://www.foxnews.com/us/new-mexico-state-police-nab-pregnant-inmate-run-days-allegedly-hijacking-corrections-vehicle",
+          "paywall": false,
+          "publishedAt": "2026-11-30T16:13:40.000Z"
+        }
+      ]
+    },
+    {
+      "id": "18z0dem",
+      "section": "us",
+      "headline": "Los Angeles braces for 'life-threatening' storms and flash floods",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "An Earthquake Rattled Nerves in L.A. Now Comes a ‘Life-Threatening’ Storm.",
+          "url": "https://www.nytimes.com/2026/11/30/us/los-angeles-rain-earthquake-anxiety.html",
+          "paywall": true,
+          "publishedAt": "2026-11-30T23:05:56.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Los Angeles braces for 'life-threatening' storms and flash floods",
+          "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-11-30T22:57:15.000Z"
+        }
+      ]
+    },
+    {
+      "id": "l2dw64",
+      "section": "us",
+      "headline": "House report slams CIA for secrecy over JFK assassination",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "House report slams CIA for secrecy over JFK assassination",
+          "url": "https://thehill.com/homenews/house/6249771-house-oversight-jfk-report/",
+          "paywall": false,
+          "publishedAt": "2026-11-30T22:38:45.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "CIA misled investigators about JFK assassin Lee Harvey Oswald, House oversight report says",
+          "url": "https://www.washingtonexaminer.com/news/house/4817864/cia-misled-investigators-jfk-assassin-lee-harvey-oswald-house-oversight/",
+          "paywall": false,
+          "publishedAt": "2026-11-30T20:42:22.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cb048i",
+      "section": "us",
+      "headline": "Knicks bash 'biased left-wing' New York Times over report of skipping White House trip",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Knicks bash 'biased left-wing' New York Times over report of skipping White House trip",
+          "url": "https://thehill.com/policy/sports-gaming/6249518-knicks-blast-ny-times-trump-white-house-story/",
+          "paywall": false,
+          "publishedAt": "2026-11-30T21:11:24.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Knicks dunk on New York Times after report that NBA champions won’t visit White House",
+          "url": "https://www.washingtonexaminer.com/sports/4817863/knicks-new-york-times-nba-champions-white-house-visit/",
+          "paywall": false,
+          "publishedAt": "2026-11-30T21:43:51.000Z"
+        }
+      ]
+    }
+  ]
+}
