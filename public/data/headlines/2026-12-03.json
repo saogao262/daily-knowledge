@@ -1,0 +1,468 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T13:10:04.628Z",
+  "sources": [
+    {
+      "id": "npr",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "id": "nyt",
+      "ok": true,
+      "items": 69
+    },
+    {
+      "id": "economist",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "id": "bbc",
+      "ok": true,
+      "items": 51
+    },
+    {
+      "id": "hill",
+      "ok": true,
+      "items": 19
+    },
+    {
+      "id": "csm",
+      "ok": true,
+      "items": 9
+    },
+    {
+      "id": "fox",
+      "ok": true,
+      "items": 36
+    },
+    {
+      "id": "examiner",
+      "ok": true,
+      "items": 15
+    }
+  ],
+  "world": [
+    {
+      "id": "1pm42j8",
+      "section": "world",
+      "headline": "Rubio warns Ukraine war risks spreading into other countries",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Marco Rubio says Russia-Ukraine war could spill into other countries",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
+          "paywall": false,
+          "publishedAt": "2026-12-03T11:44:42.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "On Trump and Nvidia, Rubio Walks a Delicate Line",
+          "url": "https://www.nytimes.com/2026/12/02/us/politics/nvidia-rubio-china.html",
+          "paywall": true,
+          "publishedAt": "2026-12-02T22:44:26.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Rubio warns Ukraine war risks spreading into other countries",
+          "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-02T23:41:16.000Z"
+        },
+        {
+          "sourceId": "csm",
+          "name": "The Christian Science Monitor",
+          "leaning": "center",
+          "headline": "Russia scans West’s shifting politics for opportunity as Ukraine war grinds on",
+          "url": "https://www.csmonitor.com/World/Europe/2026/1202/russia-ukraine-war-peace-talks-europe-nato?icid=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-02T18:57:48.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO",
+          "url": "https://thehill.com/policy/international/marco-rubio-ukraine-russia-war-europe-nato/",
+          "paywall": false,
+          "publishedAt": "2026-12-02T17:11:46.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Russian ‘death squad’ claims put NATO allies on alert as Rubio sounds alarm over Ukraine war",
+          "url": "https://www.foxnews.com/world/russian-death-squad-claims-put-nato-allies-high-alert-rubio-issues-stark-warning",
+          "paywall": false,
+          "publishedAt": "2026-12-02T21:51:57.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Rubio warns of Russia-Ukraine war danger ‘metastasizing’",
+          "url": "https://www.washingtonexaminer.com/news/world/4819921/marco-rubio-warns-danger-russia-ukraine-war-spreading/",
+          "paywall": false,
+          "publishedAt": "2026-12-02T16:52:14.000Z"
+        }
+      ]
+    },
+    {
+      "id": "wgo9hk",
+      "section": "world",
+      "headline": "Where will Warren Buffett's billions go?",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
+          "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
+          "paywall": false,
+          "publishedAt": "2026-12-02T12:06:30.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Omaha Remembers Warren Buffett’s Humble Life and Legacy",
+          "url": "https://www.nytimes.com/2026/12/02/us/omaha-warren-buffett.html",
+          "paywall": true,
+          "publishedAt": "2026-12-03T08:15:42.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Where will Warren Buffett's billions go?",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-02T13:11:25.000Z"
+        }
+      ]
+    },
+    {
+      "id": "13fq4dw",
+      "section": "world",
+      "headline": "North Korea and China pledged closer ties in Kim's first state visit",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+          "paywall": false,
+          "publishedAt": "2026-12-02T10:22:26.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "North Korea and China pledged closer ties in Kim's first state visit",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-02T05:04:02.000Z"
+        },
+        {
+          "sourceId": "csm",
+          "name": "The Christian Science Monitor",
+          "leaning": "center",
+          "headline": "Recognition for the ‘hermit kingdom’: What Kim got from his China visit",
+          "url": "https://www.csmonitor.com/World/Asia-Pacific/2026/1202/kim-china-trip-north-korea-hermit-kingdom?icid=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-02T21:48:56.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1djgxxg",
+      "section": "world",
+      "headline": "India wants a bigger parliament – but who wins, who loses?",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
+          "url": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
+          "paywall": false,
+          "publishedAt": "2026-12-02T12:59:13.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Plan to Transform India’s Parliament Passes Its First Test",
+          "url": "https://www.nytimes.com/2026/12/01/world/asia/modi-india-parliament-womens-quota-delimitation.html",
+          "paywall": true,
+          "publishedAt": "2026-12-02T03:08:55.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "India wants a bigger parliament – but who wins, who loses?",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-02T01:15:13.000Z"
+        }
+      ]
+    },
+    {
+      "id": "5wguey",
+      "section": "world",
+      "headline": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "The Aftermath of a Strike in Central Kyiv",
+          "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
+          "paywall": true,
+          "publishedAt": "2026-12-03T10:31:51.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-03T12:24:39.000Z"
+        }
+      ]
+    }
+  ],
+  "us": [
+    {
+      "id": "2xs7hw",
+      "section": "us",
+      "headline": "Fort Hood attacker to appeal firing squad execution to US Supreme Court",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Court Overturns Decision to Delay Execution of Nidal Hasan, Fort Hood Shooter",
+          "url": "https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html",
+          "paywall": true,
+          "publishedAt": "2026-12-03T06:11:57.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Fort Hood attacker to appeal firing squad execution to US Supreme Court",
+          "url": "https://www.bbc.co.uk/news/articles/cm3rg7gpewl7o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-03T04:03:34.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Fort Hood shooter Nidal Hasan asks Supreme Court to halt Saturday's firing squad execution",
+          "url": "https://www.foxnews.com/us/appeals-court-rules-fort-hood-terrorist-nidal-hasan-stay-execution",
+          "paywall": false,
+          "publishedAt": "2026-12-02T22:48:43.000Z"
+        }
+      ]
+    },
+    {
+      "id": "11844jd",
+      "section": "us",
+      "headline": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+          "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-03T10:18:30.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Read: Huang testimony to Senate Banking Committee",
+          "url": "https://thehill.com/policy/technology/6256007-nvidia-jensen-huang-opening-statement-senate-banking-committee/",
+          "paywall": false,
+          "publishedAt": "2026-12-03T12:13:03.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Nvidia CEO Jensen Huang testifies in public Senate hearing over suspected Chinese spy and more top headlines",
+          "url": "https://www.foxnews.com/us/nvidia-ceo-jensen-huang-testifies-public-senate-hearing-over-suspected-chinese-spy-more-top-headlines",
+          "paywall": false,
+          "publishedAt": "2026-12-03T12:31:17.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Alleged Chinese spy asked Jensen Huang for Nvidia job, Meeks says",
+          "url": "https://www.washingtonexaminer.com/policy/technology/4821202/alleged-chinese-spy-jensen-huang-nvidia-job/",
+          "paywall": false,
+          "publishedAt": "2026-12-03T04:51:43.000Z"
+        }
+      ]
+    },
+    {
+      "id": "k0z9bo",
+      "section": "us",
+      "headline": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapons bans",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
+          "paywall": false,
+          "publishedAt": "2026-12-02T10:00:00.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Could a Supreme Court Case Revive Gun Control as a Political Issue?",
+          "url": "https://www.nytimes.com/2026/12/03/us/politics/ar15-assault-rifle-ban-supreme-court.html",
+          "paywall": true,
+          "publishedAt": "2026-12-03T10:04:25.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+          "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-03T11:04:20.000Z"
+        },
+        {
+          "sourceId": "csm",
+          "name": "The Christian Science Monitor",
+          "leaning": "center",
+          "headline": "Too popular to be banned? Supreme Court takes up landmark gun case.",
+          "url": "https://www.csmonitor.com/USA/Justice/2026/1202/supreme-court-assault-weapons-ban?icid=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-02T22:56:47.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1f1ndp8",
+      "section": "us",
+      "headline": "US Senate passes bill to compel release of more Epstein documents",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress",
+          "paywall": false,
+          "publishedAt": "2026-12-02T19:11:42.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Epstein Files Bill Heads to Trump After Clearing Congress",
+          "url": "https://www.nytimes.com/2026/12/02/us/politics/senate-epstein-files-bill.html",
+          "paywall": true,
+          "publishedAt": "2026-12-02T20:31:16.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "US Senate passes bill to compel release of more Epstein documents",
+          "url": "https://www.bbc.co.uk/news/articles/cm0evdypv4yno?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-02T21:31:29.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1139l5n",
+      "section": "us",
+      "headline": "'Gnarly' storm causes flash flooding and prompts rescues across southern California",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Southern California Digs Out From Record-Breaking Storm and Heavy Floods",
+          "url": "https://www.nytimes.com/2026/12/02/us/la-floods-california-storm-rain.html",
+          "paywall": true,
+          "publishedAt": "2026-12-03T03:51:32.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "'Gnarly' storm causes flash flooding and prompts rescues across southern California",
+          "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-02T11:31:35.000Z"
+        }
+      ]
+    }
+  ]
+}
