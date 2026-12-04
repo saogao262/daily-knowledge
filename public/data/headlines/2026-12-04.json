@@ -1,0 +1,452 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T19:38:32.286Z",
+  "sources": [
+    {
+      "id": "npr",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "id": "nyt",
+      "ok": true,
+      "items": 64
+    },
+    {
+      "id": "economist",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "id": "bbc",
+      "ok": true,
+      "items": 50
+    },
+    {
+      "id": "hill",
+      "ok": true,
+      "items": 23
+    },
+    {
+      "id": "csm",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "id": "fox",
+      "ok": true,
+      "items": 34
+    },
+    {
+      "id": "examiner",
+      "ok": true,
+      "items": 17
+    }
+  ],
+  "world": [
+    {
+      "id": "17l4kvl",
+      "section": "world",
+      "headline": "Five killed in explosion at Russian nuclear centre, officials say",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+          "paywall": true,
+          "publishedAt": "2026-12-04T18:14:41.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Five killed in explosion at Russian nuclear centre, officials say",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-04T18:19:52.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked",
+          "url": "https://thehill.com/policy/international/russia-nuclear-research-center-explosion/",
+          "paywall": false,
+          "publishedAt": "2026-12-04T18:55:50.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Five people killed during fire at Russia's main nuclear weapons research center",
+          "url": "https://www.foxnews.com/world/five-people-killed-fire-russias-main-nuclear-weapons-research-center",
+          "paywall": false,
+          "publishedAt": "2026-12-04T17:53:29.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Five killed at Russian nuclear weapons research center",
+          "url": "https://www.washingtonexaminer.com/news/world/4822930/five-killed-russian-nuclear-weapons-research-center/",
+          "paywall": false,
+          "publishedAt": "2026-12-04T13:20:13.000Z"
+        }
+      ]
+    },
+    {
+      "id": "ugq9dr",
+      "section": "world",
+      "headline": "Moscow demands the release of a Russian TV journalist in ICE custody",
+      "leanings": [
+        "left",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Moscow demands the release of a Russian TV journalist in ICE custody",
+          "url": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
+          "paywall": false,
+          "publishedAt": "2026-12-04T16:21:45.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "After U.S. Arrests Russian Journalist, Moscow Warns of Payback",
+          "url": "https://www.nytimes.com/2026/12/03/us/politics/russian-journalist-arrest-payback.html",
+          "paywall": true,
+          "publishedAt": "2026-12-04T01:04:24.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Russia demands ‘immediate release’ of journalist detained by DHS",
+          "url": "https://www.washingtonexaminer.com/news/world/4822006/russia-demands-immediate-release-journalist-detained-by-dhs/",
+          "paywall": false,
+          "publishedAt": "2026-12-03T18:25:45.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1mzc2ba",
+      "section": "world",
+      "headline": "Judge orders release of Princeton student detained by ICE",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Judge Orders Release of Princeton Ph.D. Student Detained by ICE",
+          "url": "https://www.nytimes.com/2026/12/04/us/princeton-chinese-student-released-ice.html",
+          "paywall": true,
+          "publishedAt": "2026-12-04T15:35:14.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Judge orders release of Princeton student detained by ICE",
+          "url": "https://thehill.com/homenews/education/6259241-princeton-student-ice-dhs-china/",
+          "paywall": false,
+          "publishedAt": "2026-12-04T14:53:39.000Z"
+        }
+      ]
+    },
+    {
+      "id": "21gpkc",
+      "section": "world",
+      "headline": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Syrian Military Officers Killed in Incident in Saudi Arabia",
+          "url": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
+          "paywall": true,
+          "publishedAt": "2026-12-04T06:28:41.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-03T19:10:57.000Z"
+        }
+      ]
+    },
+    {
+      "id": "a2mb5r",
+      "section": "world",
+      "headline": "China seeks to regulate relationships between humans and robots",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "China seeks to regulate relationships between humans and robots",
+          "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-03T18:53:03.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "China targets humanoid-robot romance with proposed 'one-click' emotional shutoff standard",
+          "url": "https://www.foxnews.com/world/china-targets-humanoid-robot-romance-proposed-one-click-emotional-shutoff-standard",
+          "paywall": false,
+          "publishedAt": "2026-12-04T00:53:22.000Z"
+        }
+      ]
+    }
+  ],
+  "us": [
+    {
+      "id": "1cajw1d",
+      "section": "us",
+      "headline": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
+          "paywall": true,
+          "publishedAt": "2026-12-04T19:27:01.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-04T19:07:37.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "John Bolton sentenced to 6 months in prison in classified documents case",
+          "url": "https://thehill.com/regulation/court-battles/6259064-john-bolton-sentenced-prison-sensitive-documents/",
+          "paywall": false,
+          "publishedAt": "2026-12-04T18:40:03.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "John Bolton sentenced to six months in prison in classified information case",
+          "url": "https://www.washingtonexaminer.com/news/justice/4823041/john-bolton-sentenced-six-months-prison-classified-information-case/",
+          "paywall": false,
+          "publishedAt": "2026-12-04T18:50:14.000Z"
+        }
+      ]
+    },
+    {
+      "id": "gl81jw",
+      "section": "us",
+      "headline": "Second US judge blocks Trump's plan to build giant arch",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Siding With D.C. and Virginia, Judge Keeps Trump’s Triumphal Arch on Hold",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html",
+          "paywall": true,
+          "publishedAt": "2026-12-04T15:30:39.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Second US judge blocks Trump's plan to build giant arch",
+          "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-04T14:05:34.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Federal judge rules Kennedy Center can close for renovations, lifting block",
+          "url": "https://thehill.com/regulation/court-battles/6259760-judge-reverses-kennedy-center-closure/",
+          "paywall": false,
+          "publishedAt": "2026-12-04T17:45:03.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Judge permits Kennedy Center closure for renovation project",
+          "url": "https://www.washingtonexaminer.com/news/justice/4823471/judge-christopher-cooper-permits-kennedy-center-closure-renovations/",
+          "paywall": false,
+          "publishedAt": "2026-12-04T19:17:57.000Z"
+        }
+      ]
+    },
+    {
+      "id": "13gjfb0",
+      "section": "us",
+      "headline": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html",
+          "paywall": true,
+          "publishedAt": "2026-12-04T19:29:42.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "US Supreme Court will not stop Fort Hood attacker's execution",
+          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-04T19:36:32.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Supreme Court denies Nidal Hasan's bid to stay execution",
+          "url": "https://www.foxnews.com/us/supreme-court-denies-nidal-hasans-bid-stay-execution",
+          "paywall": false,
+          "publishedAt": "2026-12-04T19:31:54.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1940jxi",
+      "section": "us",
+      "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "economist",
+          "name": "The Economist",
+          "leaning": "left",
+          "headline": "The other tech-smuggling scheme",
+          "url": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme",
+          "paywall": true,
+          "publishedAt": "2026-12-03T13:57:54.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Elon Musk and Other Tech Leaders Defend Jensen Huang After Senate Hearing",
+          "url": "https://www.nytimes.com/2026/12/04/us/jensen-huang-nvidia-hearing-tech-leaders.html",
+          "paywall": true,
+          "publishedAt": "2026-12-04T19:29:02.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-04T18:24:10.000Z"
+        },
+        {
+          "sourceId": "csm",
+          "name": "The Christian Science Monitor",
+          "leaning": "center",
+          "headline": "Nvidia’s Jensen Huang faces bipartisan pushback on chips, affairs, and national security",
+          "url": "https://www.csmonitor.com/USA/Politics/2026/1203/jensen-huang-testimony-congress-nvidia?icid=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-03T22:59:14.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Ty Cobb: Jensen Huang controversy could lead to Trump impeachment",
+          "url": "https://thehill.com/homenews/administration/6259675-ty-cobb-predicts-trump-impeachment/",
+          "paywall": false,
+          "publishedAt": "2026-12-04T17:11:35.000Z"
+        }
+      ]
+    },
+    {
+      "id": "df8uz",
+      "section": "us",
+      "headline": "Trump’s timely trip to chip country",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Trump’s timely trip to chip country",
+          "url": "https://thehill.com/newsletters/1230-report/6259739-donald-trump-arizona-chip-factory-nvidia-fallout-jensen-huang-russia-ukraine-dc/",
+          "paywall": false,
+          "publishedAt": "2026-12-04T17:40:16.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "WATCH LIVE: Trump speaks at the inauguration of a new TSMC chip plant in Phoenix",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4823489/watch-live-trump-tsmc-chip-plant-phoenix/",
+          "paywall": false,
+          "publishedAt": "2026-12-04T18:41:49.000Z"
+        }
+      ]
+    }
+  ]
+}
