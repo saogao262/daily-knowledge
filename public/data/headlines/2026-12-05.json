@@ -1,0 +1,508 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T19:08:59.636Z",
+  "sources": [
+    {
+      "id": "npr",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "id": "nyt",
+      "ok": true,
+      "items": 56
+    },
+    {
+      "id": "economist",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "bbc",
+      "ok": true,
+      "items": 41
+    },
+    {
+      "id": "hill",
+      "ok": true,
+      "items": 21
+    },
+    {
+      "id": "csm",
+      "ok": true,
+      "items": 5
+    },
+    {
+      "id": "fox",
+      "ok": true,
+      "items": 31
+    },
+    {
+      "id": "examiner",
+      "ok": true,
+      "items": 15
+    }
+  ],
+  "world": [
+    {
+      "id": "edgmro",
+      "section": "world",
+      "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
+          "paywall": true,
+          "publishedAt": "2026-12-05T10:48:17.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-05T19:04:15.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "US F-16 fighter jet goes down near Iran; pilot rescued, source says",
+          "url": "https://thehill.com/policy/defense/6260770-us-f16-pilot-rescued-hormuz/",
+          "paywall": false,
+          "publishedAt": "2026-12-04T23:59:20.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "US F-16 fighter jet goes down near the Strait of Hormuz; pilot rescued by drone boat",
+          "url": "https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat",
+          "paywall": false,
+          "publishedAt": "2026-12-05T01:18:40.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "F-16 pilot survives going down near Strait of Hormuz thanks to drone boat rescue",
+          "url": "https://www.washingtonexaminer.com/policy/defense/4824023/f-16-pilot-survive-down-strait-of-hormuz-drone-boat-rescue/",
+          "paywall": false,
+          "publishedAt": "2026-12-05T00:11:35.000Z"
+        }
+      ]
+    },
+    {
+      "id": "hnlmic",
+      "section": "world",
+      "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+          "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+          "paywall": false,
+          "publishedAt": "2026-12-05T10:43:08.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+          "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+          "paywall": true,
+          "publishedAt": "2026-12-05T18:50:40.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-05T18:08:07.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Deadly attack on Canadian-operated gold mine in Pakistan leaves dozens held hostage",
+          "url": "https://www.foxnews.com/world/deadly-attack-canadian-operated-gold-mine-pakistan-leaves-dozens-held-hostage",
+          "paywall": false,
+          "publishedAt": "2026-12-05T16:18:46.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1ijf38n",
+      "section": "world",
+      "headline": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Planes drop leaflets over Havana calling for free Cuban elections",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+          "paywall": false,
+          "publishedAt": "2026-12-04T17:45:22.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
+          "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+          "paywall": true,
+          "publishedAt": "2026-12-05T00:49:20.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+          "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-05T15:55:50.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Leaflets dropped over Havana calling for free elections",
+          "url": "https://www.washingtonexaminer.com/news/world/4823414/leaflet-drop-havana-cuba-free-election/",
+          "paywall": false,
+          "publishedAt": "2026-12-04T20:23:23.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1f3ocgk",
+      "section": "world",
+      "headline": "Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+          "paywall": true,
+          "publishedAt": "2026-12-04T18:14:42.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked",
+          "url": "https://thehill.com/policy/international/russia-nuclear-research-center-explosion/",
+          "paywall": false,
+          "publishedAt": "2026-12-04T18:55:50.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Five people killed during fire at Russia's main nuclear weapons research center",
+          "url": "https://www.foxnews.com/world/five-people-killed-fire-russias-main-nuclear-weapons-research-center",
+          "paywall": false,
+          "publishedAt": "2026-12-04T17:53:29.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Five killed at Russian nuclear weapons research center",
+          "url": "https://www.washingtonexaminer.com/news/world/4822930/five-killed-russian-nuclear-weapons-research-center/",
+          "paywall": false,
+          "publishedAt": "2026-12-04T13:20:13.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1940jxi",
+      "section": "world",
+      "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
+          "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
+          "paywall": true,
+          "publishedAt": "2026-12-05T09:55:43.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-05T02:34:15.000Z"
+        }
+      ]
+    }
+  ],
+  "us": [
+    {
+      "id": "13gjfb0",
+      "section": "us",
+      "headline": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad",
+          "url": "https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html",
+          "paywall": true,
+          "publishedAt": "2026-12-05T19:05:28.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-05T15:11:37.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Supreme Court again denies Hasan's motion to delay execution",
+          "url": "https://thehill.com/regulation/court-battles/6261242-court-denies-nidal-hasan-delay/",
+          "paywall": false,
+          "publishedAt": "2026-12-05T19:03:40.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Nidal Hasan’s firing squad execution set for Saturday after latest appeal is denied",
+          "url": "https://www.foxnews.com/us/nidal-hasan-firing-squad-execution-set-saturday-latest-appeal-denied",
+          "paywall": false,
+          "publishedAt": "2026-12-05T12:38:14.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Nidal Hasan lawyers appeal to Supreme Court to stay execution",
+          "url": "https://www.washingtonexaminer.com/news/supreme-court/4824299/nidal-hasan-lawyer-appeal-supreme-court-stay-execution/",
+          "paywall": false,
+          "publishedAt": "2026-12-05T17:31:14.000Z"
+        }
+      ]
+    },
+    {
+      "id": "6tdhqw",
+      "section": "us",
+      "headline": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+          "url": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
+          "paywall": false,
+          "publishedAt": "2026-12-05T05:33:26.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Trump Chooses Michael Waltz to Be White House Press Secretary",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html",
+          "paywall": true,
+          "publishedAt": "2026-12-05T14:20:29.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-05T10:04:08.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Zacharia congratulates Waltz on press secretary role: 'Trump chose the right man'",
+          "url": "https://thehill.com/homenews/administration/6261238-katie-zacharia-mike-waltz-press-secretary/",
+          "paywall": false,
+          "publishedAt": "2026-12-05T15:07:10.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Who is Mike Waltz, Trump’s next White House press secretary?",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4824247/who-is-mike-waltz-trump-white-house-press-secretary/",
+          "paywall": false,
+          "publishedAt": "2026-12-05T15:52:04.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pyufj9",
+      "section": "us",
+      "headline": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Trump visits chipmaking site after Jensen Huang faces bipartisan scrutiny",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6063910/trump-visits-chipmaking-site-after-jensen-huang-faces-bipartisan-scrutiny",
+          "paywall": false,
+          "publishedAt": "2026-12-05T12:40:00.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony",
+          "url": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html",
+          "paywall": true,
+          "publishedAt": "2026-12-05T08:22:37.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+          "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-05T03:44:06.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "The Memo: Jensen Huang controversy exposes Trump’s weaker hold on GOP",
+          "url": "https://thehill.com/homenews/analysis/6260720-senate-questions-jensen-huang-ai/",
+          "paywall": false,
+          "publishedAt": "2026-12-05T17:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pkrb7w",
+      "section": "us",
+      "headline": "Trump posthumously pardons jazz legend Billie Holiday",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Trump pardons jazz singer Billie Holiday, dozens of others",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+          "paywall": false,
+          "publishedAt": "2026-12-05T18:25:34.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Billie Holiday Receives Posthumous Pardon From Trump",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-billie-holiday-posthumous-pardon.html",
+          "paywall": true,
+          "publishedAt": "2026-12-05T03:59:58.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Trump posthumously pardons jazz legend Billie Holiday",
+          "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-04T21:55:57.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1m4h9mi",
+      "section": "us",
+      "headline": "Luigi Mangione asks judge to cap prison sentence at 25 years",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Luigi Mangione asks judge to cap prison sentence at 25 years",
+          "url": "https://thehill.com/regulation/court-battles/6261275-luigi-mangione-25-year-sentence-judge/",
+          "paywall": false,
+          "publishedAt": "2026-12-05T15:53:45.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Luigi Mangione's lawyers request 25-year sentence for health exec murderer",
+          "url": "https://www.foxnews.com/us/luigi-mangione-lawyers-request-25-year-sentence-health-exec-murderer",
+          "paywall": false,
+          "publishedAt": "2026-12-05T18:49:44.000Z"
+        }
+      ]
+    }
+  ]
+}
