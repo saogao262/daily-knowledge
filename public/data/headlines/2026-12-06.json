@@ -1,0 +1,387 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T19:05:47.630Z",
+  "sources": [
+    {
+      "id": "npr",
+      "ok": true,
+      "items": 17
+    },
+    {
+      "id": "nyt",
+      "ok": true,
+      "items": 34
+    },
+    {
+      "id": "economist",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "id": "bbc",
+      "ok": true,
+      "items": 39
+    },
+    {
+      "id": "hill",
+      "ok": true,
+      "items": 17
+    },
+    {
+      "id": "csm",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "id": "fox",
+      "ok": true,
+      "items": 25
+    },
+    {
+      "id": "examiner",
+      "ok": true,
+      "items": 10
+    }
+  ],
+  "world": [
+    {
+      "id": "kx58no",
+      "section": "world",
+      "headline": "Hamas military chief killed in overnight Gaza strike",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Israeli strike kills Hamas military chief in Gaza",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+          "paywall": false,
+          "publishedAt": "2026-12-06T14:55:35.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Hamas military chief killed in overnight Gaza strike",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-06T12:17:02.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Exclusive video shows Hamas terrorists using Gaza aid warehouse as military base",
+          "url": "https://www.foxnews.com/world/exclusive-video-shows-hamas-terrorists-using-gaza-aid-warehouse-military-base",
+          "paywall": false,
+          "publishedAt": "2026-12-05T20:18:25.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Israeli strike kills Hamas military chief and three others in Gaza",
+          "url": "https://www.washingtonexaminer.com/news/world/4824448/israel-strike-hamas-military-chief-killed-gaza/",
+          "paywall": false,
+          "publishedAt": "2026-12-06T15:32:05.000Z"
+        }
+      ]
+    },
+    {
+      "id": "hnlmic",
+      "section": "world",
+      "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+          "paywall": false,
+          "publishedAt": "2026-12-06T08:53:14.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+          "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+          "paywall": true,
+          "publishedAt": "2026-12-05T22:08:11.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-06T03:21:21.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Deadly attack on Canadian-operated gold mine in Pakistan leaves dozens held hostage",
+          "url": "https://www.foxnews.com/world/deadly-attack-canadian-operated-gold-mine-pakistan-leaves-dozens-held-hostage",
+          "paywall": false,
+          "publishedAt": "2026-12-05T16:18:46.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1d6xgfh",
+      "section": "world",
+      "headline": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+      "leanings": [
+        "left",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+          "paywall": false,
+          "publishedAt": "2026-12-06T17:13:38.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Saudi-led coalition launches 'decisive' response against Iran-backed Houthis following 'terrorist acts'",
+          "url": "https://www.foxnews.com/world/saudi-led-coalition-launches-decisive-response-against-iran-backed-houthis-following-terrorist-acts",
+          "paywall": false,
+          "publishedAt": "2026-12-05T15:43:57.000Z"
+        }
+      ]
+    }
+  ],
+  "us": [
+    {
+      "id": "znyszb",
+      "section": "us",
+      "headline": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Chuck Schumer, Senate Democratic Leader, Will Retire in 2028, Ending a Nearly Half-Century Run",
+          "url": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html",
+          "paywall": true,
+          "publishedAt": "2026-12-06T19:03:10.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-06T18:02:44.000Z"
+        },
+        {
+          "sourceId": "csm",
+          "name": "The Christian Science Monitor",
+          "leaning": "center",
+          "headline": "Chuck Schumer won’t seek reelection in 2028",
+          "url": "https://www.csmonitor.com/USA/2026/1206/Schumer-retiring-2028-Democratic-leadership?icid=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-06T14:23:17.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Schumer says leadership challenge did not influence retirement decision",
+          "url": "https://thehill.com/homenews/senate/6262091-schumer-senate-leader-retirement/",
+          "paywall": false,
+          "publishedAt": "2026-12-06T17:32:15.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "READ IN FULL: Schumer announces 2028 Senate retirement",
+          "url": "https://www.washingtonexaminer.com/news/senate/4824475/read-in-full-chuck-schumer-retiring-senate-2028/",
+          "paywall": false,
+          "publishedAt": "2026-12-06T17:36:30.000Z"
+        }
+      ]
+    },
+    {
+      "id": "jgqsgg",
+      "section": "us",
+      "headline": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
+          "url": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
+          "paywall": true,
+          "publishedAt": "2026-12-06T16:33:32.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+          "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-06T02:39:16.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Survivors and witnesses recount Nidal Hasan's firing squad execution 17 years after Fort Hood attack",
+          "url": "https://www.foxnews.com/us/survivors-witnesses-recount-nidal-hasans-firing-squad-execution-17-years-after-fort-hood-attack",
+          "paywall": false,
+          "publishedAt": "2026-12-05T21:11:09.000Z"
+        }
+      ]
+    },
+    {
+      "id": "edgmro",
+      "section": "us",
+      "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "U.S. Military Is Investigating Friendly Fire in F-16 Downing",
+          "url": "https://www.nytimes.com/2026/12/05/us/politics/military-investigating-friendly-fire-hormuz.html",
+          "paywall": true,
+          "publishedAt": "2026-12-05T21:45:45.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-05T19:04:15.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "US Air Force investigating whether F16 pilot was shot down by friendly fire over Strait of Hormuz",
+          "url": "https://www.foxnews.com/us/us-air-force-investigating-f16-pilot-shot-down-friendly-fire-strait-hormuz",
+          "paywall": false,
+          "publishedAt": "2026-12-06T14:04:09.000Z"
+        }
+      ]
+    },
+    {
+      "id": "jsv9oh",
+      "section": "us",
+      "headline": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
+          "paywall": false,
+          "publishedAt": "2026-12-05T19:27:13.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+          "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-05T20:46:13.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Luigi Mangione's lawyers request 25-year sentence for health exec murderer",
+          "url": "https://www.foxnews.com/us/luigi-mangione-lawyers-request-25-year-sentence-health-exec-murderer",
+          "paywall": false,
+          "publishedAt": "2026-12-05T18:49:44.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1f4t1do",
+      "section": "us",
+      "headline": "Trump renames California forest after film star John Wayne",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
+          "paywall": false,
+          "publishedAt": "2026-12-06T00:28:49.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Trump’s Renaming of California Landmarks for John Wayne Is a ‘Waste of Time,’ Some Say",
+          "url": "https://www.nytimes.com/2026/12/06/us/california-trump-john-wayne-renaming.html",
+          "paywall": true,
+          "publishedAt": "2026-12-06T16:07:30.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Trump renames California forest after film star John Wayne",
+          "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-05T16:59:38.000Z"
+        }
+      ]
+    }
+  ]
+}
