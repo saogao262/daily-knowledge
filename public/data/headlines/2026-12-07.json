@@ -1,0 +1,368 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-08T00:22:41.881Z",
+  "sources": [
+    {
+      "id": "npr",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "id": "nyt",
+      "ok": true,
+      "items": 49
+    },
+    {
+      "id": "economist",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "bbc",
+      "ok": true,
+      "items": 48
+    },
+    {
+      "id": "hill",
+      "ok": true,
+      "items": 26
+    },
+    {
+      "id": "csm",
+      "ok": true,
+      "items": 9
+    },
+    {
+      "id": "fox",
+      "ok": true,
+      "items": 36
+    },
+    {
+      "id": "examiner",
+      "ok": true,
+      "items": 16
+    }
+  ],
+  "world": [
+    {
+      "id": "1obe18z",
+      "section": "world",
+      "headline": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+          "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+          "paywall": false,
+          "publishedAt": "2026-12-07T12:09:08.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "A New Israeli Government?",
+          "url": "https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html",
+          "paywall": true,
+          "publishedAt": "2026-12-07T20:45:12.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+          "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-07T15:21:07.000Z"
+        },
+        {
+          "sourceId": "csm",
+          "name": "The Christian Science Monitor",
+          "leaning": "center",
+          "headline": "Israel’s Eisenkot announces ‘emergency government’ to oust Netanyahu",
+          "url": "https://www.csmonitor.com/World/Middle-East/2026/1206/eisenkot-israel-netanyahu-coalition-elections-arab-parties?icid=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-06T23:13:21.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Eisenkot’s fragile ’emergency government’ will rely on Arab and ultra-Orthodox support",
+          "url": "https://www.washingtonexaminer.com/news/world/4824978/eisenkot-fragile-emergency-government-arab-ultra-orthodox-support/",
+          "paywall": false,
+          "publishedAt": "2026-12-07T19:52:29.000Z"
+        }
+      ]
+    },
+    {
+      "id": "xlt5ey",
+      "section": "world",
+      "headline": "Israel says it killed Hamas commander in Gaza strike",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Israeli strike kills Hamas military chief in Gaza",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+          "paywall": false,
+          "publishedAt": "2026-12-06T14:55:35.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Israel says it killed Hamas commander in Gaza strike",
+          "url": "https://thehill.com/policy/international/6262365-idf-kills-hamas-commander-sabih/",
+          "paywall": false,
+          "publishedAt": "2026-12-06T22:19:02.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Netanyahu’s grip on power set to end as former Israeli military chief forms coalition",
+          "url": "https://www.foxnews.com/world/netanyahus-grip-power-set-end-former-israeli-military-chief-forms-coalition",
+          "paywall": false,
+          "publishedAt": "2026-12-06T19:59:12.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Israeli strike kills Hamas military chief and three others in Gaza",
+          "url": "https://www.washingtonexaminer.com/news/world/4824448/israel-strike-hamas-military-chief-killed-gaza/",
+          "paywall": false,
+          "publishedAt": "2026-12-06T15:32:05.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1brp7tq",
+      "section": "world",
+      "headline": "Belgian murderer swaps clothes with daughter to escape prison",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Woman Escapes Prison by Swapping Clothes With Her Teen Daughter",
+          "url": "https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html",
+          "paywall": true,
+          "publishedAt": "2026-12-07T21:10:20.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Belgian murderer swaps clothes with daughter to escape prison",
+          "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-07T17:08:23.000Z"
+        }
+      ]
+    },
+    {
+      "id": "107g3q3",
+      "section": "world",
+      "headline": "Zelensky: ‘I’m not sure’ Trump is my friend",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Zelensky: ‘I’m not sure’ Trump is my friend",
+          "url": "https://thehill.com/policy/international/6264101-zelensky-denies-trump-friendship/",
+          "paywall": false,
+          "publishedAt": "2026-12-07T20:07:19.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "'Who is the boss, Trump or Putin?' Zelenskyy dares Russian leader to meet him after G20 snub",
+          "url": "https://www.foxnews.com/world/who-boss-trump-putin-zelenskyy-dares-russian-leader-meet-him-after-g20-snub",
+          "paywall": false,
+          "publishedAt": "2026-12-07T02:47:51.000Z"
+        }
+      ]
+    },
+    {
+      "id": "xauxmv",
+      "section": "world",
+      "headline": "US military disables tanker attempting to break Iran naval blockade in Gulf of Oman",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "US military disables tanker attempting to break Iran naval blockade in Gulf of Oman",
+          "url": "https://thehill.com/policy/defense/6262548-u-s-military-disables-tanker-iran-naval-blockade/",
+          "paywall": false,
+          "publishedAt": "2026-12-06T23:22:19.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "US strikes Iran-linked tanker in Gulf of Oman as crew repeatedly ignores blockade warnings",
+          "url": "https://www.foxnews.com/world/us-strikes-iran-linked-tanker-gulf-oman-crew-repeatedly-ignores-blockade-warnings",
+          "paywall": false,
+          "publishedAt": "2026-12-06T23:17:39.000Z"
+        }
+      ]
+    }
+  ],
+  "us": [
+    {
+      "id": "1m3opeq",
+      "section": "us",
+      "headline": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "How power factors into the Jacky Liang tragedy",
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6067995/how-power-factors-into-the-jacky-liang-tragedy",
+          "paywall": false,
+          "publishedAt": "2026-12-07T22:01:14.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+          "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-07T23:00:49.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Brooklyn chef Jacky Liang subway beating suspect faces upgraded murder charge",
+          "url": "https://www.foxnews.com/us/brooklyn-chef-jacky-liang-subway-beating-suspect-faces-upgraded-murder-charge",
+          "paywall": false,
+          "publishedAt": "2026-12-07T20:09:45.000Z"
+        }
+      ]
+    },
+    {
+      "id": "hv6ol",
+      "section": "us",
+      "headline": "Navy says 14 sailors died by suicide, 124 attempted suicide across nine strike groups",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Navy says 14 sailors died by suicide, 124 attempted suicide across nine strike groups",
+          "url": "https://thehill.com/policy/defense/6264429-navy-suicide-deaths-cao/",
+          "paywall": false,
+          "publishedAt": "2026-12-07T22:13:15.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Fourteen sailors have died by suicide across Navy’s nine carrier strike groups since Iran war began",
+          "url": "https://www.washingtonexaminer.com/policy/defense/4825592/fourteen-sailors-suicide-navy-carrier-strike-groups-iran-31-attempts-in-one-carrier-group-alone/",
+          "paywall": false,
+          "publishedAt": "2026-12-07T22:42:20.000Z"
+        }
+      ]
+    },
+    {
+      "id": "s0whjb",
+      "section": "us",
+      "headline": "Vance offers to speak with lawmakers about his role in Jensen Huang’s Nvidia return",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Vance offers to speak with lawmakers about his role in Jensen Huang’s Nvidia return",
+          "url": "https://thehill.com/homenews/administration/6264323-vance-nvidia-ceo-scandal/",
+          "paywall": false,
+          "publishedAt": "2026-12-07T22:03:20.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Vance open to speaking with Congress about involvement in Huang’s return to Nvidia",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4825459/vance-open-to-speaking-congress-about-involvement-jensen-huang-return-nvidia/",
+          "paywall": false,
+          "publishedAt": "2026-12-07T21:26:08.000Z"
+        }
+      ]
+    },
+    {
+      "id": "ilr8lz",
+      "section": "us",
+      "headline": "Chris Murphy Says in Video He’s Recovering From Stroke",
+      "leanings": [
+        "left",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Chris Murphy Says in Video He’s Recovering From Stroke",
+          "url": "https://www.nytimes.com/2026/12/07/us/politics/senator-chris-murphy-stroke-recovery.html",
+          "paywall": true,
+          "publishedAt": "2026-12-07T21:47:37.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Chris Murphy says he is leaving rehab for home as he recovers from stroke",
+          "url": "https://www.washingtonexaminer.com/news/senate/4825525/chris-murphy-leaving-rehab-stroke/",
+          "paywall": false,
+          "publishedAt": "2026-12-07T21:28:35.000Z"
+        }
+      ]
+    }
+  ]
+}
