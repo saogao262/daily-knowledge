@@ -1,0 +1,482 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T22:15:01.735Z",
+  "sources": [
+    {
+      "id": "npr",
+      "ok": true,
+      "items": 19
+    },
+    {
+      "id": "nyt",
+      "ok": true,
+      "items": 82
+    },
+    {
+      "id": "economist",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "bbc",
+      "ok": true,
+      "items": 45
+    },
+    {
+      "id": "hill",
+      "ok": true,
+      "items": 26
+    },
+    {
+      "id": "csm",
+      "ok": true,
+      "items": 7
+    },
+    {
+      "id": "fox",
+      "ok": true,
+      "items": 38
+    },
+    {
+      "id": "examiner",
+      "ok": true,
+      "items": 18
+    }
+  ],
+  "world": [
+    {
+      "id": "43itdr",
+      "section": "world",
+      "headline": "Far right takes power in German state for first time since World War Two",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "A far-right party will lead a German state for the first time since the Nazi era",
+          "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+          "paywall": false,
+          "publishedAt": "2026-12-08T12:29:28.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
+          "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
+          "paywall": true,
+          "publishedAt": "2026-12-08T20:22:01.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Far right takes power in German state for first time since World War Two",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-08T16:56:50.000Z"
+        },
+        {
+          "sourceId": "csm",
+          "name": "The Christian Science Monitor",
+          "leaning": "center",
+          "headline": "The far right now runs a German state. Its bigger test lies ahead.",
+          "url": "https://www.csmonitor.com/World/Europe/2026/1208/afd-germany-saxony-anhalt-politics-siegmund-coalition?icid=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-08T21:00:10.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Far-right party takes power in a German state for the first time since World War II",
+          "url": "https://thehill.com/policy/international/german-far-right-party-nazi-era/",
+          "paywall": false,
+          "publishedAt": "2026-12-08T20:29:08.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Right-wing AfD wins German state elections as establishment ‘firewall’ fails",
+          "url": "https://www.washingtonexaminer.com/news/world/4826204/right-wing-afd-wins-german-state-election/",
+          "paywall": false,
+          "publishedAt": "2026-12-08T14:43:23.000Z"
+        }
+      ]
+    },
+    {
+      "id": "dhep2t",
+      "section": "world",
+      "headline": "Israel is on the verge of a new government. What next?",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Why Israel’s Emerging Government Appears Fragile",
+          "url": "https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government-eisenkot-coalition.html",
+          "paywall": true,
+          "publishedAt": "2026-12-08T16:04:26.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Israel is on the verge of a new government. What next?",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-07T19:41:02.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "US, Israel question UN official for urging Gaza rebuilding without saying Hamas must disarm",
+          "url": "https://www.foxnews.com/world/us-israel-question-un-official-urging-gaza-rebuilding-without-saying-hamas-must-disarm",
+          "paywall": false,
+          "publishedAt": "2026-12-08T19:49:49.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Eisenkot’s fragile ’emergency government’ will rely on Arab and ultra-Orthodox support",
+          "url": "https://www.washingtonexaminer.com/news/world/4824978/eisenkot-fragile-emergency-government-arab-ultra-orthodox-support/",
+          "paywall": false,
+          "publishedAt": "2026-12-07T19:52:29.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1brp7tq",
+      "section": "world",
+      "headline": "Belgian murderer swaps clothes with daughter to escape prison",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Woman Escapes Prison by Swapping Clothes With Her Teen Daughter",
+          "url": "https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html",
+          "paywall": true,
+          "publishedAt": "2026-12-08T16:55:18.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Belgian murderer swaps clothes with daughter to escape prison",
+          "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-07T17:08:23.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Woman convicted of murdering ex-husband reportedly walks out of prison in teen daughter’s clothes",
+          "url": "https://www.foxnews.com/world/woman-convicted-murdering-ex-husband-reportedly-walks-out-prison-teen-daughters-clothes",
+          "paywall": false,
+          "publishedAt": "2026-12-08T02:53:54.000Z"
+        }
+      ]
+    },
+    {
+      "id": "69w71f",
+      "section": "world",
+      "headline": "Kenya court declares $2.5bn US health deal unconstitutional",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Kenyan High Court Voids Health Deal With U.S.",
+          "url": "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html",
+          "paywall": true,
+          "publishedAt": "2026-12-08T22:09:15.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Kenya court declares $2.5bn US health deal unconstitutional",
+          "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-08T09:21:13.000Z"
+        }
+      ]
+    },
+    {
+      "id": "6w0lrs",
+      "section": "world",
+      "headline": "Two years after Assad, optimism gives way to realism in Syria",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Syria celebrates two years after Assad's fall",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6054883/syria-celebrates-two-years-after-assads-fall",
+          "paywall": false,
+          "publishedAt": "2026-12-08T21:27:21.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Two years after Assad, optimism gives way to realism in Syria",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-08T05:53:15.000Z"
+        }
+      ]
+    }
+  ],
+  "us": [
+    {
+      "id": "1syfhuz",
+      "section": "us",
+      "headline": "Steven Cheung to step down as Trump's White House communications director",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Steven Cheung, Trump’s Communications Director, Will Leave the White House",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/steven-cheung-trump-communications-director-leaving.html",
+          "paywall": true,
+          "publishedAt": "2026-12-08T21:44:13.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Steven Cheung to step down as Trump's White House communications director",
+          "url": "https://www.bbc.co.uk/news/articles/c6e3dp9qpqjlo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-08T22:03:43.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Waltz: Trump wants 'fighter' in White House press room",
+          "url": "https://thehill.com/homenews/administration/6263203-mike-waltz-white-house-press-secretary/",
+          "paywall": false,
+          "publishedAt": "2026-12-07T16:14:42.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Steven Cheung leaves White House communications director role after Waltz steps in as press secretary",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4826949/steven-cheung-leave-white-house-communication-director-role/",
+          "paywall": false,
+          "publishedAt": "2026-12-08T19:49:09.000Z"
+        }
+      ]
+    },
+    {
+      "id": "xke1le",
+      "section": "us",
+      "headline": "What AOC's Senate run could mean for her political future",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "AOC is Running for Senate. Who Could Replace Her in the House?",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-house-replacement-candidates.html",
+          "paywall": true,
+          "publishedAt": "2026-12-08T21:18:37.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "What AOC's Senate run could mean for her political future",
+          "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-08T21:24:03.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Schumer ‘glad’ Ocasio-Cortez is running for his seat but stops short of endorsement",
+          "url": "https://thehill.com/homenews/senate/6267032-schumer-glad-aoc-running-senate/",
+          "paywall": false,
+          "publishedAt": "2026-12-08T20:46:24.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Schumer praises AOC but stops short of endorsing her bid to replace him",
+          "url": "https://www.washingtonexaminer.com/news/campaigns/congressional/4827121/schumer-praises-aoc-stops-short-endorsing-her-bid-replace-him/",
+          "paywall": false,
+          "publishedAt": "2026-12-08T21:32:30.000Z"
+        }
+      ]
+    },
+    {
+      "id": "15e5502",
+      "section": "us",
+      "headline": "Supreme Court wrestles with Arizona proof-of-citizenship, voter purge laws",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Supreme Court Tangles Over Challenge to Arizona Voter Registration Laws",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html",
+          "paywall": true,
+          "publishedAt": "2026-12-08T19:52:32.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Supreme Court wrestles with Arizona proof-of-citizenship, voter purge laws",
+          "url": "https://thehill.com/homenews/campaign/6264741-supreme-court-arizona-voting-laws-citizenship/",
+          "paywall": false,
+          "publishedAt": "2026-12-08T20:28:34.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Supreme Court hears case that could upend states’ ability to prevent noncitizen voting and more top headlines",
+          "url": "https://www.foxnews.com/us/supreme-court-hears-case-could-upend-ability-prevent-noncitizen-voting-more-top-headlines",
+          "paywall": false,
+          "publishedAt": "2026-12-08T12:11:47.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Supreme Court appears dubious of left-wing effort to strike Arizona’s proof-of-citizenship voting law",
+          "url": "https://www.washingtonexaminer.com/news/supreme-court/4826287/supreme-court-arizona-proof-of-citizenship-noncitizen-voting-law/",
+          "paywall": false,
+          "publishedAt": "2026-12-08T20:45:03.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1oe1e82",
+      "section": "us",
+      "headline": "What we know about New York subway killing of chef Liang Jie Cai",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "What's next for the family of Liang Jie Cai, who was slain in the subway",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069487/whats-next-for-the-family-of-liang-jie-cai-who-was-slain-in-the-subway",
+          "paywall": false,
+          "publishedAt": "2026-12-08T21:10:33.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "What we know about New York subway killing of chef Liang Jie Cai",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-08T21:42:10.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Brooklyn chef Jacky Liang subway beating suspect faces upgraded murder charge",
+          "url": "https://www.foxnews.com/us/brooklyn-chef-jacky-liang-subway-beating-suspect-faces-upgraded-murder-charge",
+          "paywall": false,
+          "publishedAt": "2026-12-07T20:09:45.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1rm2mjy",
+      "section": "us",
+      "headline": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Ocasio-Cortez returned to a familiar restaurant for her Senate announcement.",
+          "url": "https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president/ocasio-cortez-returned-to-a-familiar-restaurant-for-her-senate-announcement",
+          "paywall": true,
+          "publishedAt": "2026-12-08T21:35:55.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-08T19:31:06.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Ocasio-Cortez crushes dreams of progressives with Senate decision",
+          "url": "https://thehill.com/homenews/campaign/6267137-democrats-react-aoc-presidential-exit/",
+          "paywall": false,
+          "publishedAt": "2026-12-08T21:33:15.000Z"
+        }
+      ]
+    }
+  ]
+}
