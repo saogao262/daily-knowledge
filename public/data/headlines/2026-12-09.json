@@ -1,0 +1,452 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-10T01:20:44.926Z",
+  "sources": [
+    {
+      "id": "npr",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "id": "nyt",
+      "ok": true,
+      "items": 87
+    },
+    {
+      "id": "economist",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "bbc",
+      "ok": true,
+      "items": 47
+    },
+    {
+      "id": "hill",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "id": "csm",
+      "ok": true,
+      "items": 9
+    },
+    {
+      "id": "fox",
+      "ok": true,
+      "items": 42
+    },
+    {
+      "id": "examiner",
+      "ok": true,
+      "items": 20
+    }
+  ],
+  "world": [
+    {
+      "id": "c51fsg",
+      "section": "world",
+      "headline": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
+          "paywall": false,
+          "publishedAt": "2026-12-09T08:40:12.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+          "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+          "paywall": true,
+          "publishedAt": "2026-12-09T19:27:04.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-09T10:33:42.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Yemen's Iran-backed Houthi rebels strike a second skyscraper in the Saudi capital",
+          "url": "https://thehill.com/policy/international/saudi-arabia-kingdom-tower-houthi-rebels-iran/",
+          "paywall": false,
+          "publishedAt": "2026-12-09T16:06:40.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Houthis strike iconic Kingdom Tower in Saudi capital, injuring 13 after evacuation",
+          "url": "https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation",
+          "paywall": false,
+          "publishedAt": "2026-12-09T02:22:21.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Houthis strike iconic tower in Saudi Arabia, wounding 13",
+          "url": "https://www.washingtonexaminer.com/news/world/4827875/houthis-strike-kingdom-tower-saudi-arabia/",
+          "paywall": false,
+          "publishedAt": "2026-12-09T15:49:22.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1hrzl7e",
+      "section": "world",
+      "headline": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "The Far Right AfD’s Win in Germany Rattles Europe",
+          "url": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
+          "paywall": true,
+          "publishedAt": "2026-12-09T21:44:43.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+          "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-09T15:45:58.000Z"
+        },
+        {
+          "sourceId": "csm",
+          "name": "The Christian Science Monitor",
+          "leaning": "center",
+          "headline": "The far right now runs a German state. Its bigger test lies ahead.",
+          "url": "https://www.csmonitor.com/World/Europe/2026/1208/afd-germany-saxony-anhalt-politics-siegmund-coalition?icid=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-08T21:00:10.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Far-right party takes power in a German state for the first time since World War II",
+          "url": "https://thehill.com/policy/international/german-far-right-party-nazi-era/",
+          "paywall": false,
+          "publishedAt": "2026-12-08T20:29:08.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Right-wing AfD wins German state elections as establishment ‘firewall’ fails",
+          "url": "https://www.washingtonexaminer.com/news/world/4826204/right-wing-afd-wins-german-state-election/",
+          "paywall": false,
+          "publishedAt": "2026-12-08T14:43:23.000Z"
+        }
+      ]
+    },
+    {
+      "id": "z5zbbk",
+      "section": "world",
+      "headline": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
+          "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
+          "paywall": true,
+          "publishedAt": "2026-12-08T19:04:59.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+          "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-09T21:41:34.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Ultra-Orthodox party joins Gadi Eisenkot’s anti-Netanyahu coalition",
+          "url": "https://www.washingtonexaminer.com/news/world/4828018/ultra-orthodox-party-joins-gadi-eisenkot-anti-netanyahu-coalition/",
+          "paywall": false,
+          "publishedAt": "2026-12-09T16:35:44.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1vpewfk",
+      "section": "world",
+      "headline": "Iran in public shutdown over flu outbreak and gas shortages",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Iran Shuts Down to Contend With Flu and Energy Crisis",
+          "url": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
+          "paywall": true,
+          "publishedAt": "2026-12-09T16:46:34.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Iran in public shutdown over flu outbreak and gas shortages",
+          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-09T12:49:43.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Iran orders nationwide shutdown amid energy shortage, flu spike",
+          "url": "https://thehill.com/policy/international/6269894-iran-war-shutdown-flu-energy/",
+          "paywall": false,
+          "publishedAt": "2026-12-09T21:30:46.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1qn5w9m",
+      "section": "world",
+      "headline": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+          "paywall": true,
+          "publishedAt": "2026-12-09T13:54:25.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+          "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-09T17:45:48.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Rubio distances himself from Lutnick on Megaspeed, Nvidia chips",
+          "url": "https://thehill.com/homenews/administration/6269867-rubio-distances-himself-from-lutnick-on-megaspeed-nvidia-chips/",
+          "paywall": false,
+          "publishedAt": "2026-12-09T21:17:42.000Z"
+        }
+      ]
+    }
+  ],
+  "us": [
+    {
+      "id": "is1cpx",
+      "section": "us",
+      "headline": "FBI chief Patel made undisclosed trip to Russia: Report",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "FBI Director Kash Patel Stops in Russia for a Mystery Visit",
+          "url": "https://www.nytimes.com/2026/12/09/us/politics/kash-patel-fbi-russia-visit.html",
+          "paywall": true,
+          "publishedAt": "2026-12-09T23:21:40.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "FBI chief Patel made undisclosed trip to Russia: Report",
+          "url": "https://thehill.com/homenews/administration/6270300-patel-russia-trip-confirmed/",
+          "paywall": false,
+          "publishedAt": "2026-12-09T22:59:30.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "FBI says Patel back from ‘counterpart engagements’ after reported weekend trip to Russia",
+          "url": "https://www.washingtonexaminer.com/news/world/4828835/fbi-kash-patel-russia-trip-counterpart-engagements/",
+          "paywall": false,
+          "publishedAt": "2026-12-09T22:04:25.000Z"
+        }
+      ]
+    },
+    {
+      "id": "ese2me",
+      "section": "us",
+      "headline": "In immigration-heavy term, Supreme Court weighs deference to presidents",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Trump administration faces Supreme Court questions on third-country deportations",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6070629/trump-administration-faces-supreme-court-questions-on-third-country-deportations",
+          "paywall": false,
+          "publishedAt": "2026-12-09T23:35:59.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Supreme Court Justices Appear Skeptical of Trump’s Third-Country Deportation Process",
+          "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html",
+          "paywall": true,
+          "publishedAt": "2026-12-09T21:00:08.000Z"
+        },
+        {
+          "sourceId": "csm",
+          "name": "The Christian Science Monitor",
+          "leaning": "center",
+          "headline": "In immigration-heavy term, Supreme Court weighs deference to presidents",
+          "url": "https://www.csmonitor.com/USA/Justice/2026/1208/supreme-court-immigration-third-country-deportations?icid=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-08T20:08:19.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1tjsgtd",
+      "section": "us",
+      "headline": "Cassidy: Impeaching Trump was ‘the best vote I ever took in my life’",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Cassidy: Impeaching Trump was ‘the best vote I ever took in my life’",
+          "url": "https://thehill.com/homenews/senate/6270431-cassidy-trump-impeachment-conviction-vote/",
+          "paywall": false,
+          "publishedAt": "2026-12-09T23:45:56.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Emotional Cassidy stands by Jan. 6 Trump impeachment vote: ‘Best vote I ever took’",
+          "url": "https://www.washingtonexaminer.com/news/senate/4829073/bill-cassidy-jan-6-trump-impeachment-vote/",
+          "paywall": false,
+          "publishedAt": "2026-12-10T00:45:21.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1sod52f",
+      "section": "us",
+      "headline": "House Republicans block Green's effort to impeach Trump",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "House Republicans block Green's effort to impeach Trump",
+          "url": "https://thehill.com/homenews/house/6270291-green-trump-impeachment-motion-fails/",
+          "paywall": false,
+          "publishedAt": "2026-12-09T22:55:42.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "House votes to kill Trump impeachment articles",
+          "url": "https://www.washingtonexaminer.com/news/house/4828708/house-votes-kill-trump-impeachment/",
+          "paywall": false,
+          "publishedAt": "2026-12-09T22:55:39.000Z"
+        }
+      ]
+    },
+    {
+      "id": "s888ab",
+      "section": "us",
+      "headline": "He Invited Neighbors Over to Pray. Now It’s a Supreme Court Case.",
+      "leanings": [
+        "left",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "He Invited Neighbors Over to Pray. Now It’s a Supreme Court Case.",
+          "url": "https://www.nytimes.com/2026/12/09/us/ohio-prayer-gathering-supreme-court.html",
+          "paywall": true,
+          "publishedAt": "2026-12-09T19:00:37.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Supreme Court grapples with fate of religious liberty case over home prayer permit fight",
+          "url": "https://www.washingtonexaminer.com/news/supreme-court/4828589/justices-hear-home-prayer-permit-case/",
+          "paywall": false,
+          "publishedAt": "2026-12-09T22:42:39.000Z"
+        }
+      ]
+    }
+  ]
+}
