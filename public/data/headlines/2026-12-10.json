@@ -1,0 +1,481 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-11T04:13:47.896Z",
+  "sources": [
+    {
+      "id": "npr",
+      "ok": true,
+      "items": 13
+    },
+    {
+      "id": "nyt",
+      "ok": true,
+      "items": 78
+    },
+    {
+      "id": "economist",
+      "ok": true,
+      "items": 7
+    },
+    {
+      "id": "bbc",
+      "ok": true,
+      "items": 54
+    },
+    {
+      "id": "hill",
+      "ok": true,
+      "items": 27
+    },
+    {
+      "id": "csm",
+      "ok": true,
+      "items": 7
+    },
+    {
+      "id": "fox",
+      "ok": true,
+      "items": 37
+    },
+    {
+      "id": "examiner",
+      "ok": true,
+      "items": 20
+    }
+  ],
+  "world": [
+    {
+      "id": "1p29bmg",
+      "section": "world",
+      "headline": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "What to know about Israel's new government",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government",
+          "paywall": false,
+          "publishedAt": "2026-12-10T09:44:44.000Z"
+        },
+        {
+          "sourceId": "economist",
+          "name": "The Economist",
+          "leaning": "left",
+          "headline": "Congressional Democrats want to shake up relations with Israel",
+          "url": "https://www.economist.com/united-states/2026/12/10/congressional-democrats-want-to-shake-up-relations-with-israel",
+          "paywall": true,
+          "publishedAt": "2026-12-10T14:07:35.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Netanyahu’s Ouster May Purge Some of the Anger at Israel in Washington",
+          "url": "https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html",
+          "paywall": true,
+          "publishedAt": "2026-12-11T03:33:54.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+          "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-11T00:12:22.000Z"
+        },
+        {
+          "sourceId": "csm",
+          "name": "The Christian Science Monitor",
+          "leaning": "center",
+          "headline": "Pledging ‘healing’ and a new direction, Israel’s Eisenkot replaces Netanyahu",
+          "url": "https://www.csmonitor.com/World/Middle-East/2026/1210/eisenkot-israel-netanyahu-government-knesset?icid=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-10T22:29:21.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Netanyahu ousted as Eisenkot confirmed as Israel's prime minister",
+          "url": "https://thehill.com/policy/international/6272914-gadi-eisenkot-ousts-netanyahu-israel/",
+          "paywall": false,
+          "publishedAt": "2026-12-10T20:41:29.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Netanyahu era ends for now as Gadi Eisenkot becomes Israel’s new prime minister",
+          "url": "https://www.foxnews.com/world/netanyahu-era-ends-gadi-eisenkot-becomes-israels-new-prime-minister",
+          "paywall": false,
+          "publishedAt": "2026-12-10T20:15:51.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Gadi Eisenkot ousts Netanyahu as Israeli prime minister after winning confidence vote to form new government",
+          "url": "https://www.washingtonexaminer.com/news/world/4830361/eisenkot-ousts-netanyahu-israel-prime-minister/",
+          "paywall": false,
+          "publishedAt": "2026-12-10T20:30:47.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1kmr565",
+      "section": "world",
+      "headline": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Twin Drone Attacks in Colombia Signal Growing Targeting of Cities",
+          "url": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html",
+          "paywall": true,
+          "publishedAt": "2026-12-10T23:40:01.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+          "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-10T06:07:39.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Colombian president survives suspected assassination attempt as drone strike kills one",
+          "url": "https://www.foxnews.com/world/colombian-president-survives-suspected-assassination-attempt-drone-strike-kills-one",
+          "paywall": false,
+          "publishedAt": "2026-12-09T23:21:04.000Z"
+        }
+      ]
+    },
+    {
+      "id": "44pwyu",
+      "section": "world",
+      "headline": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Why Princess Diana's beloved revenge dress sold for $7.2 million",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys",
+          "paywall": false,
+          "publishedAt": "2026-12-10T09:44:25.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+          "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-10T21:05:53.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Princess Diana's 'revenge dress' sells for nearly $7.2 million at auction",
+          "url": "https://thehill.com/blogs/in-the-know/6269241-princess-diana-revenge-dress-sothebys-auction/",
+          "paywall": false,
+          "publishedAt": "2026-12-09T18:21:45.000Z"
+        }
+      ]
+    },
+    {
+      "id": "eunwd9",
+      "section": "world",
+      "headline": "Canada has been quietly building its first ever foreign spy service, Carney says",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Canada Will Create Its First Foreign Spy Agency, Carney Says",
+          "url": "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html",
+          "paywall": true,
+          "publishedAt": "2026-12-10T20:36:03.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Canada has been quietly building its first ever foreign spy service, Carney says",
+          "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-10T18:01:01.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Carney says Canada to create foreign spy agency for the first time",
+          "url": "https://thehill.com/policy/international/6272139-carney-canada-foreign-spy-agency/",
+          "paywall": false,
+          "publishedAt": "2026-12-10T17:58:02.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1r6u2r8",
+      "section": "world",
+      "headline": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+      "leanings": [
+        "left",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+          "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+          "paywall": true,
+          "publishedAt": "2026-12-09T19:27:05.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Saudi crown prince pulls out of Trump's Miami G20 summit as Houthi terror attacks rock kingdom",
+          "url": "https://www.foxnews.com/world/saudi-crown-prince-pulls-out-trump-miami-g20-summit-houthi-terror-attacks-rock-kingdom",
+          "paywall": false,
+          "publishedAt": "2026-12-11T03:23:06.000Z"
+        }
+      ]
+    }
+  ],
+  "us": [
+    {
+      "id": "1dkoflj",
+      "section": "us",
+      "headline": "Trump administration ends deportation protections for Lebanese immigrants",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Trump administration faces Supreme Court questions on third-country deportations",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6070629/trump-administration-faces-supreme-court-questions-on-third-country-deportations",
+          "paywall": false,
+          "publishedAt": "2026-12-09T23:35:59.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Second Thoughts on Third-Country Deportations at the Supreme Court?",
+          "url": "https://www.nytimes.com/2026/12/10/us/politics/the-docket-third-country-deportation.html",
+          "paywall": true,
+          "publishedAt": "2026-12-10T17:02:31.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Trump administration ends deportation protections for Lebanese immigrants",
+          "url": "https://thehill.com/homenews/administration/6273287-trump-terminates-lebanon-tps/",
+          "paywall": false,
+          "publishedAt": "2026-12-10T22:54:07.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Trump administration asks Supreme Court to strike federal court’s revival of TPS for Venezuela",
+          "url": "https://www.washingtonexaminer.com/news/supreme-court/4830535/trump-administration-supreme-court-court-revival-tps-venezuela/",
+          "paywall": false,
+          "publishedAt": "2026-12-10T22:21:43.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lgbi15",
+      "section": "us",
+      "headline": "House passes Iran war powers resolution for fourth time",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "House Passes Measure to Limit Trump’s Power to Continue War With Iran",
+          "url": "https://www.nytimes.com/2026/12/10/us/politics/trump-war-powers-iran-house.html",
+          "paywall": true,
+          "publishedAt": "2026-12-10T22:56:15.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "House passes Iran war powers resolution for fourth time",
+          "url": "https://thehill.com/homenews/house/6273476-house-passes-fourth-iran-war-powers-resolution/",
+          "paywall": false,
+          "publishedAt": "2026-12-10T23:20:38.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "House passes latest Iran war powers resolution in rebuke to Trump",
+          "url": "https://www.washingtonexaminer.com/news/house/4830536/house-passes-iran-war-powers-resolution-trump/",
+          "paywall": false,
+          "publishedAt": "2026-12-10T23:18:06.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1oj8zz0",
+      "section": "us",
+      "headline": "President Trump is now an FBI Special Agent. What does that mean?",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Special Agent Trump: At F.B.I., a President Eager for Titles Gains Another",
+          "url": "https://www.nytimes.com/2026/12/10/us/politics/trump-fbi-special-agent.html",
+          "paywall": true,
+          "publishedAt": "2026-12-10T21:17:02.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "President Trump is now an FBI Special Agent. What does that mean?",
+          "url": "https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-10T18:59:39.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "FBI agents doubted seriousness of Trump-Russia collusion probe: ‘Cue the circus music’",
+          "url": "https://www.washingtonexaminer.com/news/investigations/4830392/fbi-agents-doubted-seriousness-of-trump-russia-collusion-probe-cue-the-circus-music/",
+          "paywall": false,
+          "publishedAt": "2026-12-10T22:27:43.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1uwcijh",
+      "section": "us",
+      "headline": "Luigi Mangione must face state murder trial, New York court rules",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Judge rules that Mangione will face New York trial on murder, weapons charges",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6070953/judge-rules-that-mangione-will-face-new-york-trial-on-murder-weapons-charges",
+          "paywall": false,
+          "publishedAt": "2026-12-10T22:18:12.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Luigi Mangione must face state murder trial, New York court rules",
+          "url": "https://www.bbc.co.uk/news/articles/crz6q2v1vd34o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-10T17:31:39.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "New York judge denies Luigi Mangione's double jeopardy motion, clearing way for state murder trial",
+          "url": "https://www.foxnews.com/us/new-york-judge-denies-luigi-mangione-double-jeopardy-motion-clearing-way-state-murder-trial",
+          "paywall": false,
+          "publishedAt": "2026-12-10T17:01:17.000Z"
+        }
+      ]
+    },
+    {
+      "id": "ug640y",
+      "section": "us",
+      "headline": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Two Emerging Timelines in the Nvidia Scandal",
+          "url": "https://www.nytimes.com/video/us/100000011330408/two-emerging-timelines-in-the-nvidia-scandal.html",
+          "paywall": true,
+          "publishedAt": "2026-12-10T22:19:40.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-10T10:10:25.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "GOP rep: 'Every American should be concerned' Huang's Nvidia scandal",
+          "url": "https://thehill.com/homenews/house/6273770-nvidia-ceo-chip-scandal/",
+          "paywall": false,
+          "publishedAt": "2026-12-11T03:59:29.000Z"
+        }
+      ]
+    }
+  ]
+}
