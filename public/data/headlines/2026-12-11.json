@@ -1,0 +1,502 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-12T03:59:22.471Z",
+  "sources": [
+    {
+      "id": "npr",
+      "ok": true,
+      "items": 14
+    },
+    {
+      "id": "nyt",
+      "ok": true,
+      "items": 80
+    },
+    {
+      "id": "economist",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "bbc",
+      "ok": true,
+      "items": 46
+    },
+    {
+      "id": "hill",
+      "ok": true,
+      "items": 26
+    },
+    {
+      "id": "csm",
+      "ok": true,
+      "items": 8
+    },
+    {
+      "id": "fox",
+      "ok": true,
+      "items": 37
+    },
+    {
+      "id": "examiner",
+      "ok": true,
+      "items": 20
+    }
+  ],
+  "world": [
+    {
+      "id": "kptrut",
+      "section": "world",
+      "headline": "What does Israel's new leader mean for the US and Trump?",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+          "url": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
+          "paywall": false,
+          "publishedAt": "2026-12-11T12:14:30.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "How Netanyahu’s Push for War With Iran Has Shaped U.S.-Israel Relations",
+          "url": "https://www.nytimes.com/video/us/100000011338822/how-netanyahus-push-for-war-with-iran-has-shaped-us-israel-relations.html",
+          "paywall": true,
+          "publishedAt": "2026-12-12T01:23:26.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "What does Israel's new leader mean for the US and Trump?",
+          "url": "https://www.bbc.co.uk/news/videos/cmy86enw85g2o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-11T21:52:18.000Z"
+        },
+        {
+          "sourceId": "csm",
+          "name": "The Christian Science Monitor",
+          "leaning": "center",
+          "headline": "World leaders congratulate Gadi Eisenkot as Israel's new prime minister",
+          "url": "https://www.csmonitor.com/World/Middle-East/2026/1211/israel-eisenkot-netanyahu-reaction-government-jerusalem?icid=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-11T14:55:49.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Trump holds up Saudi nuclear deal over Israel",
+          "url": "https://thehill.com/policy/international/6276084-trump-saudi-nuclear-deal-stalled-israel/",
+          "paywall": false,
+          "publishedAt": "2026-12-11T23:05:07.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Trump renders verdict on Netanyahu exit",
+          "url": "https://www.foxnews.com/world/trump-renders-verdict-netanyahu-exit",
+          "paywall": false,
+          "publishedAt": "2026-12-11T20:21:21.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Netanyahu refuses to go quietly, declares himself ‘next’ prime minister of Israel as Eisenkot takes power",
+          "url": "https://www.washingtonexaminer.com/news/world/4831184/netanyahu-refuses-go-quietly-next-prime-minister-israel/",
+          "paywall": false,
+          "publishedAt": "2026-12-11T21:39:45.000Z"
+        }
+      ]
+    },
+    {
+      "id": "xmeaob",
+      "section": "world",
+      "headline": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital",
+          "url": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
+          "paywall": true,
+          "publishedAt": "2026-12-11T18:52:53.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+          "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-11T16:43:48.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Russia strike unfolds amid Fox News interview after Kyiv car bomb: 'Explosions behind me'",
+          "url": "https://www.foxnews.com/world/russia-strike-unfolds-fox-news-interview-kyiv-car-bomb-explosions-behind-me",
+          "paywall": false,
+          "publishedAt": "2026-12-11T20:36:30.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Four killed by car explosion in Kyiv, Ukrainian officials say",
+          "url": "https://www.washingtonexaminer.com/news/world/4831091/four-killed-car-explosion-kyiv/",
+          "paywall": false,
+          "publishedAt": "2026-12-11T15:22:20.000Z"
+        }
+      ]
+    },
+    {
+      "id": "9d3o48",
+      "section": "world",
+      "headline": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+          "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+          "paywall": true,
+          "publishedAt": "2026-12-11T21:05:26.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-11T22:08:16.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Trump announces New Year’s ceasefire between Russia and Ukraine",
+          "url": "https://www.washingtonexaminer.com/news/world/4831348/trump-announce-new-year-ceasefire-russia-ukraine-war/",
+          "paywall": false,
+          "publishedAt": "2026-12-11T17:24:42.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1qq0br9",
+      "section": "world",
+      "headline": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Punch the Monkey, Who Went Viral With His Stuffed Orangutan, Dies From Parasitic Infection",
+          "url": "https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html",
+          "paywall": true,
+          "publishedAt": "2026-12-11T21:35:47.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-11T12:32:25.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Punch, viral Japanese zoo monkey known for hugging orangutan plush, dies at 1",
+          "url": "https://www.foxnews.com/world/punch-viral-japanese-zoo-monkey-known-hugging-orangutan-plush-dies-1",
+          "paywall": false,
+          "publishedAt": "2026-12-11T18:45:43.000Z"
+        }
+      ]
+    },
+    {
+      "id": "uly9cs",
+      "section": "world",
+      "headline": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+          "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
+          "paywall": true,
+          "publishedAt": "2026-12-11T19:37:27.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-11T20:56:01.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Hacker dumps passport info of millions of people, including Bill Gates, Prince Harry, Angelina Jolie",
+          "url": "https://www.foxnews.com/world/hacker-dumps-passport-info-millions-people-after-exploiting-six-nations-immigration-systems",
+          "paywall": false,
+          "publishedAt": "2026-12-11T13:52:51.000Z"
+        }
+      ]
+    }
+  ],
+  "us": [
+    {
+      "id": "1w9ngr6",
+      "section": "us",
+      "headline": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
+          "paywall": false,
+          "publishedAt": "2026-12-11T20:51:10.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "One Killed in ‘Targeted Attack’ at Milwaukee Mosque, Police Say",
+          "url": "https://www.nytimes.com/2026/12/11/us/milwaukee-islamic-center-shooting-mosque.html",
+          "paywall": true,
+          "publishedAt": "2026-12-12T03:53:41.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-12T01:25:30.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "What we know about the Milwaukee mosque shooting",
+          "url": "https://thehill.com/homenews/state-watch/6276429-milwaukee-mosque-shooting-what-to-know/",
+          "paywall": false,
+          "publishedAt": "2026-12-12T03:11:49.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Shooting at Milwaukee Islamic center leaves 2 dead, including suspected shooter, in 'targeted attack'",
+          "url": "https://www.foxnews.com/us/shooting-milwaukee-islamic-center-leaves-2-dead-including-suspected-shooter",
+          "paywall": false,
+          "publishedAt": "2026-12-11T20:28:04.000Z"
+        }
+      ]
+    },
+    {
+      "id": "owrmrt",
+      "section": "us",
+      "headline": "Senate passes funding bill to avert US government shutdown",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Government Shutdown Is Averted as Senate Votes to Pass Spending Bill",
+          "url": "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html",
+          "paywall": true,
+          "publishedAt": "2026-12-12T02:20:17.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Senate passes funding bill to avert US government shutdown",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-12T03:54:14.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Live updates: Senate passes bill to avoid government shutdown",
+          "url": "https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/",
+          "paywall": false,
+          "publishedAt": "2026-12-12T02:04:57.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Senate passes House government funding bill, punting spending fight to March",
+          "url": "https://www.washingtonexaminer.com/news/senate/4831883/senate-government-funding-march-shutdown/",
+          "paywall": false,
+          "publishedAt": "2026-12-12T02:07:04.000Z"
+        }
+      ]
+    },
+    {
+      "id": "92stb8",
+      "section": "us",
+      "headline": "What to know about the new US ban on popular hemp products",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "A federal THC ban is a buzzkill for customers and businesses",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
+          "paywall": false,
+          "publishedAt": "2026-12-11T10:00:00.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "What to know about the new US ban on popular hemp products",
+          "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-11T16:54:17.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Total Wine empties THC shelves as businesses adjust to hemp ban taking effect",
+          "url": "https://www.washingtonexaminer.com/news/business/4831756/total-wine-empty-thc-shelves-hemp-ban/",
+          "paywall": false,
+          "publishedAt": "2026-12-12T00:52:09.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1uwcijh",
+      "section": "us",
+      "headline": "Luigi Mangione must face state murder trial, New York court rules",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Judge rules that Mangione will face New York trial on murder, weapons charges",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6070953/judge-rules-that-mangione-will-face-new-york-trial-on-murder-weapons-charges",
+          "paywall": false,
+          "publishedAt": "2026-12-10T22:18:12.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Luigi Mangione must face state murder trial, New York court rules",
+          "url": "https://www.bbc.co.uk/news/articles/crz6q2v1vd34o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-10T17:31:39.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "New York judge denies Luigi Mangione's double jeopardy motion, clearing way for state murder trial",
+          "url": "https://www.foxnews.com/us/new-york-judge-denies-luigi-mangione-double-jeopardy-motion-clearing-way-state-murder-trial",
+          "paywall": false,
+          "publishedAt": "2026-12-10T17:01:17.000Z"
+        }
+      ]
+    },
+    {
+      "id": "bb2ncd",
+      "section": "us",
+      "headline": "Kelly's big victory: Court rules Pentagon can't punish senator over video",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules",
+          "url": "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html",
+          "paywall": true,
+          "publishedAt": "2026-12-11T22:57:00.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Kelly's big victory: Court rules Pentagon can't punish senator over video",
+          "url": "https://thehill.com/newsletters/defense-national-security/6276236-kellys-big-victory-court-rules-pentagon-cant-punish-senator-over-video/",
+          "paywall": false,
+          "publishedAt": "2026-12-11T23:36:52.000Z"
+        }
+      ]
+    }
+  ]
+}
