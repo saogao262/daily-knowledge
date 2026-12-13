@@ -1,0 +1,432 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-13T02:36:38.365Z",
+  "sources": [
+    {
+      "id": "npr",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "id": "nyt",
+      "ok": true,
+      "items": 56
+    },
+    {
+      "id": "economist",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "id": "bbc",
+      "ok": true,
+      "items": 35
+    },
+    {
+      "id": "hill",
+      "ok": true,
+      "items": 22
+    },
+    {
+      "id": "csm",
+      "ok": true,
+      "items": 5
+    },
+    {
+      "id": "fox",
+      "ok": true,
+      "items": 31
+    },
+    {
+      "id": "examiner",
+      "ok": true,
+      "items": 20
+    }
+  ],
+  "world": [
+    {
+      "id": "kptrut",
+      "section": "world",
+      "headline": "What does Israel's new leader mean for the US and Trump?",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister",
+          "url": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
+          "paywall": true,
+          "publishedAt": "2026-12-11T19:06:10.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "What does Israel's new leader mean for the US and Trump?",
+          "url": "https://www.bbc.co.uk/news/videos/cmy86enw85g2o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-11T21:52:18.000Z"
+        },
+        {
+          "sourceId": "csm",
+          "name": "The Christian Science Monitor",
+          "leaning": "center",
+          "headline": "World leaders congratulate Gadi Eisenkot as Israel's new prime minister",
+          "url": "https://www.csmonitor.com/World/Middle-East/2026/1211/israel-eisenkot-netanyahu-reaction-government-jerusalem?icid=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-11T14:55:49.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Trump to host Xi for bilateral dinner after G20",
+          "url": "https://thehill.com/homenews/administration/6276864-trump-xi-g20-bilateral-meeting-dinner/",
+          "paywall": false,
+          "publishedAt": "2026-12-12T20:10:15.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "EXCLUSIVE: Former Balkan leader delivers grim Ukraine war prediction as Trump pushes for peace",
+          "url": "https://www.foxnews.com/world/exclusive-former-balkan-leader-delivers-grim-ukraine-war-prediction-trump-pushes-peace",
+          "paywall": false,
+          "publishedAt": "2026-12-12T11:00:48.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Trump to host world leaders at G20, but whether significant deals with China will be announced is unclear",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4831220/trump-g20-trade-deal-china/",
+          "paywall": false,
+          "publishedAt": "2026-12-12T18:03:03.000Z"
+        }
+      ]
+    },
+    {
+      "id": "16qgd7l",
+      "section": "world",
+      "headline": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Massive explosion rips through Serbian sky early Saturday morning",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning",
+          "paywall": false,
+          "publishedAt": "2026-12-12T23:15:10.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
+          "paywall": true,
+          "publishedAt": "2026-12-12T19:41:31.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-13T02:09:38.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Massive factory blasts kill at least 11, injure more than 1,700 as officials refuse to rule out 'sabotage'",
+          "url": "https://www.foxnews.com/world/massive-factory-blasts-kill-least-11-injure-more-1600-officials-refuse-rule-out-sabotage",
+          "paywall": false,
+          "publishedAt": "2026-12-12T14:52:57.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Large blasts flatten Serbian explosives factory with 11 dead and over 1,600 injured",
+          "url": "https://www.washingtonexaminer.com/news/world/4832320/large-blast-flatten-serbia-explosive-factory/",
+          "paywall": false,
+          "publishedAt": "2026-12-12T14:23:53.000Z"
+        }
+      ]
+    },
+    {
+      "id": "9d3o48",
+      "section": "world",
+      "headline": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+          "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+          "paywall": true,
+          "publishedAt": "2026-12-11T21:05:26.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-12T06:02:14.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Trump announces New Year’s ceasefire between Russia and Ukraine",
+          "url": "https://www.washingtonexaminer.com/news/world/4831348/trump-announce-new-year-ceasefire-russia-ukraine-war/",
+          "paywall": false,
+          "publishedAt": "2026-12-11T17:24:42.000Z"
+        }
+      ]
+    },
+    {
+      "id": "xmeaob",
+      "section": "world",
+      "headline": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital",
+          "url": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
+          "paywall": true,
+          "publishedAt": "2026-12-11T18:52:53.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+          "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-11T16:43:48.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Russia strike unfolds amid Fox News interview after Kyiv car bomb: 'Explosions behind me'",
+          "url": "https://www.foxnews.com/world/russia-strike-unfolds-fox-news-interview-kyiv-car-bomb-explosions-behind-me",
+          "paywall": false,
+          "publishedAt": "2026-12-11T20:36:30.000Z"
+        }
+      ]
+    },
+    {
+      "id": "owrmrt",
+      "section": "world",
+      "headline": "Senate passes funding bill to avert US government shutdown",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Senate passes funding bill to avert US government shutdown",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-12T18:35:31.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Live updates: Senate passes bill to avoid government shutdown",
+          "url": "https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/",
+          "paywall": false,
+          "publishedAt": "2026-12-12T02:04:57.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Trump signs funding bill preventing government shutdown",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4832564/trump-sign-funding-bill-prevent-government-shutdown/",
+          "paywall": false,
+          "publishedAt": "2026-12-12T19:01:02.000Z"
+        }
+      ]
+    }
+  ],
+  "us": [
+    {
+      "id": "qnhjh",
+      "section": "us",
+      "headline": "What we know about the deadly shooting at an Islamic centre in Milwaukee",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Milwaukee's Muslim community reeling after mosque shooting",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6074594/milwaukees-muslim-community-reeling-after-mosque-shooting",
+          "paywall": false,
+          "publishedAt": "2026-12-12T22:28:11.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Milwaukee Muslims Mourn After Shooting at Mosque",
+          "url": "https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-dawah-center-grief.html",
+          "paywall": true,
+          "publishedAt": "2026-12-13T01:38:21.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "What we know about the deadly shooting at an Islamic centre in Milwaukee",
+          "url": "https://www.bbc.co.uk/news/articles/cjy5xd7173v7o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-12T20:05:43.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Shooting at Milwaukee Islamic center leaves 2 dead, including suspected shooter, in 'targeted attack'",
+          "url": "https://www.foxnews.com/us/shooting-milwaukee-islamic-center-leaves-2-dead-including-suspected-shooter",
+          "paywall": false,
+          "publishedAt": "2026-12-11T20:28:04.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Trump thanks ‘very brave’ security guard in Milwaukee mosque shooting: ‘We got a little bit lucky’",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4832590/trump-security-guard-milwaukee-mosque-shooting/",
+          "paywall": false,
+          "publishedAt": "2026-12-12T20:58:39.000Z"
+        }
+      ]
+    },
+    {
+      "id": "8q9umt",
+      "section": "us",
+      "headline": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Nationwide rallies honor Jacky Liang, Chinese chef killed in the New York subway",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
+          "paywall": false,
+          "publishedAt": "2026-12-12T18:21:24.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+          "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-13T00:13:23.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Trump thanks Xi for helping Jacky Liang's family travel to US for funeral",
+          "url": "https://thehill.com/homenews/administration/6276903-trump-thanks-xi-for-helping-jacky-liangs-family-travel-to-us-for-funeral/",
+          "paywall": false,
+          "publishedAt": "2026-12-12T21:18:05.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Top NYC chefs rally to raise money for family of Jie Cai 'Jacky' Liang, Chinese chef fatally beaten in subway",
+          "url": "https://www.foxnews.com/us/nyc-chefs-rally-raise-money-family-jie-cai-jacky-liang-chinese-chef-fatally-beaten-subway",
+          "paywall": false,
+          "publishedAt": "2026-12-12T00:55:25.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "NYC subway victim’s family raises over $12 million",
+          "url": "https://www.washingtonexaminer.com/news/crime/4832614/nyc-subway-victim-family-raises-over-12-million/",
+          "paywall": false,
+          "publishedAt": "2026-12-12T21:27:58.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1h4hb0v",
+      "section": "us",
+      "headline": "Live results: Louisana holds House runoff for redistricted Fields seat",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "The Final Midterms: What to Know About Louisiana’s House Runoffs on Saturday.",
+          "url": "https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html",
+          "paywall": true,
+          "publishedAt": "2026-12-13T01:09:50.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Live results: Louisana holds House runoff for redistricted Fields seat",
+          "url": "https://thehill.com/homenews/house/6265872-live-results-louisana-house-runoff-miguez-banks/",
+          "paywall": false,
+          "publishedAt": "2026-12-12T22:00:00.000Z"
+        }
+      ]
+    }
+  ]
+}
