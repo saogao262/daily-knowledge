@@ -1,0 +1,460 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-14T02:22:40.410Z",
+  "sources": [
+    {
+      "id": "npr",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "id": "nyt",
+      "ok": true,
+      "items": 49
+    },
+    {
+      "id": "economist",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "id": "bbc",
+      "ok": true,
+      "items": 29
+    },
+    {
+      "id": "hill",
+      "ok": true,
+      "items": 23
+    },
+    {
+      "id": "csm",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "id": "fox",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "id": "examiner",
+      "ok": true,
+      "items": 15
+    }
+  ],
+  "world": [
+    {
+      "id": "c9w8qu",
+      "section": "world",
+      "headline": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Massive explosion rips through Serbian sky early Saturday morning",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning",
+          "paywall": false,
+          "publishedAt": "2026-12-12T23:15:10.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Serbian Factory Blasts Fit a Pattern of Mayhem",
+          "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html",
+          "paywall": true,
+          "publishedAt": "2026-12-13T20:46:43.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Serbia explosion death toll rises to 14 as thousands still displaced",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-13T20:59:41.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Massive factory blasts kill at least 11, injure more than 1,700 as officials refuse to rule out 'sabotage'",
+          "url": "https://www.foxnews.com/world/massive-factory-blasts-kill-least-11-injure-more-1600-officials-refuse-rule-out-sabotage",
+          "paywall": false,
+          "publishedAt": "2026-12-12T14:52:57.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Serbian rescuers find more bodies after explosives factory blast, raising death toll to 14",
+          "url": "https://www.washingtonexaminer.com/news/world/4832844/serbia-explosives-factory-explosion-death-toll/",
+          "paywall": false,
+          "publishedAt": "2026-12-13T14:19:44.000Z"
+        }
+      ]
+    },
+    {
+      "id": "hnkbq0",
+      "section": "world",
+      "headline": "White House reports Trump will sign trade deal with Vietnam during G20 summit",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "The era of globalism is over, says the Trump administration ahead of G20 summit",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit",
+          "paywall": false,
+          "publishedAt": "2026-12-13T22:01:49.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Trump and China at Odds Over Nuclear Arms Control Ahead of G20",
+          "url": "https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html",
+          "paywall": true,
+          "publishedAt": "2026-12-14T00:44:36.000Z"
+        },
+        {
+          "sourceId": "csm",
+          "name": "The Christian Science Monitor",
+          "leaning": "center",
+          "headline": "As Trump hosts G20 in Miami, his guests will be navigating a shifting US",
+          "url": "https://www.csmonitor.com/USA/Foreign-Policy/2026/1213/As-Trump-hosts-G20-in-Miami-his-guests-will-be-navigating-a-shifting-US?icid=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-13T10:00:11.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "White House reports Trump will sign trade deal with Vietnam during G20 summit",
+          "url": "https://thehill.com/homenews/administration/6276872-trump-vietnam-trade-deal-g20/",
+          "paywall": false,
+          "publishedAt": "2026-12-12T20:15:15.000Z"
+        }
+      ]
+    },
+    {
+      "id": "c0i3x0",
+      "section": "world",
+      "headline": "Protest against Israel's new government leads to arrests",
+      "leanings": [
+        "left",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Protest against Israel's new government leads to arrests",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
+          "paywall": false,
+          "publishedAt": "2026-12-13T11:52:27.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "A Chance for a U.S.-Israel Reset",
+          "url": "https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html",
+          "paywall": true,
+          "publishedAt": "2026-12-13T20:33:32.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Netanyahu vows political comeback as supporters rally against Israel's new government: 'We will return'",
+          "url": "https://www.foxnews.com/world/netanyahu-vows-political-comeback-supporters-rally-against-israels-new-government-we-will-return",
+          "paywall": false,
+          "publishedAt": "2026-12-12T23:47:36.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Netanyahu vows ‘struggle’ against new Israeli government after violent protests",
+          "url": "https://www.washingtonexaminer.com/news/world/4832891/netanyahu-eisenkot-israel-government-violent-protests/",
+          "paywall": false,
+          "publishedAt": "2026-12-13T15:16:44.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1nr9uo4",
+      "section": "world",
+      "headline": "Escaped tiger recaptured alive in India after a week on loose",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+          "paywall": false,
+          "publishedAt": "2026-12-13T22:28:54.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search",
+          "url": "https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html",
+          "paywall": true,
+          "publishedAt": "2026-12-13T14:56:07.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Escaped tiger recaptured alive in India after a week on loose",
+          "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-13T02:25:54.000Z"
+        }
+      ]
+    },
+    {
+      "id": "c7eeka",
+      "section": "world",
+      "headline": "Senior US officials believe there is 'good chance' of trade deal with India",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Canada and India Reach Sweeping Trade Deal",
+          "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
+          "paywall": true,
+          "publishedAt": "2026-12-12T23:22:39.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Senior US officials believe there is 'good chance' of trade deal with India",
+          "url": "https://thehill.com/policy/international/6277958-us-india-trade-deal-likelihood/",
+          "paywall": false,
+          "publishedAt": "2026-12-14T01:21:17.000Z"
+        }
+      ]
+    }
+  ],
+  "us": [
+    {
+      "id": "qnhjh",
+      "section": "us",
+      "headline": "What we know about the deadly shooting at an Islamic centre in Milwaukee",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
+          "url": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman",
+          "paywall": false,
+          "publishedAt": "2026-12-13T03:02:46.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "After Milwaukee Shooting, Mosques Grapple With How to Protect Worshipers",
+          "url": "https://www.nytimes.com/2026/12/13/us/milwaukee-shooting-mosque-security-measures.html",
+          "paywall": true,
+          "publishedAt": "2026-12-13T10:01:03.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "What we know about the deadly shooting at an Islamic centre in Milwaukee",
+          "url": "https://www.bbc.co.uk/news/articles/cjy5xd7173v7o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-12T20:05:43.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Mamdani says Milwaukee mosque shooting has prompted 'silence' among Republicans",
+          "url": "https://thehill.com/homenews/state-watch/6277334-mamdani-condemns-gop-silence/",
+          "paywall": false,
+          "publishedAt": "2026-12-13T18:51:30.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Mamdani blames ‘normalization of bigotry’ for rise in mosque attacks after Milwaukee shooting",
+          "url": "https://www.washingtonexaminer.com/news/crime/4832934/mamdani-bigotry-mosque-attacks-milwaukee-shooting/",
+          "paywall": false,
+          "publishedAt": "2026-12-13T17:37:21.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1iz85k7",
+      "section": "us",
+      "headline": "Philadelphia chosen to host 2028 Democratic National Convention",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Philadelphia to Host 2028 Democratic National Convention",
+          "url": "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html",
+          "paywall": true,
+          "publishedAt": "2026-12-14T02:18:29.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Philadelphia chosen to host 2028 Democratic National Convention",
+          "url": "https://thehill.com/policy/6277857-philadelphia-to-host-2028-dnc/",
+          "paywall": false,
+          "publishedAt": "2026-12-13T23:11:41.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Democrats select Philadelphia for 2028 DNC",
+          "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4833032/democrats-select-philadelphia-2028-dnc/",
+          "paywall": false,
+          "publishedAt": "2026-12-14T00:22:03.000Z"
+        }
+      ]
+    },
+    {
+      "id": "632gc1",
+      "section": "us",
+      "headline": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
+      "leanings": [
+        "left",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
+          "paywall": false,
+          "publishedAt": "2026-12-13T12:04:23.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course",
+          "url": "https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html",
+          "paywall": true,
+          "publishedAt": "2026-12-13T06:02:02.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Federal judge halts Trump’s planned renovation of DC golf course",
+          "url": "https://www.washingtonexaminer.com/news/justice/4832821/federal-judge-halts-trump-renovation-dc-golf-course/",
+          "paywall": false,
+          "publishedAt": "2026-12-13T14:32:03.000Z"
+        }
+      ]
+    },
+    {
+      "id": "7c4xy3",
+      "section": "us",
+      "headline": "One Dead in Shooting at Indiana Mall, Police Say",
+      "leanings": [
+        "left",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "One Dead in Shooting at Indiana Mall, Police Say",
+          "url": "https://www.nytimes.com/2026/12/13/us/indiana-college-mall-shooting-bloomington.html",
+          "paywall": true,
+          "publishedAt": "2026-12-14T00:42:58.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Man, 19, killed in mall shooting that triggered Indiana University emergency alert",
+          "url": "https://www.foxnews.com/us/man-19-killed-mall-shooting-triggered-indiana-university-emergency-alert",
+          "paywall": false,
+          "publishedAt": "2026-12-13T22:43:47.000Z"
+        }
+      ]
+    },
+    {
+      "id": "8q9umt",
+      "section": "us",
+      "headline": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Nationwide rallies honor Jacky Liang, Chinese chef killed in the New York subway",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
+          "paywall": false,
+          "publishedAt": "2026-12-12T18:21:24.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
+          "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-13T19:22:18.000Z"
+        }
+      ]
+    }
+  ]
+}
