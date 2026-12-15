@@ -1,0 +1,451 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T08:21:39.286Z",
+  "sources": [
+    {
+      "id": "npr",
+      "ok": true,
+      "items": 17
+    },
+    {
+      "id": "nyt",
+      "ok": true,
+      "items": 62
+    },
+    {
+      "id": "economist",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "bbc",
+      "ok": true,
+      "items": 36
+    },
+    {
+      "id": "hill",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "id": "csm",
+      "ok": true,
+      "items": 7
+    },
+    {
+      "id": "fox",
+      "ok": true,
+      "items": 34
+    },
+    {
+      "id": "examiner",
+      "ok": true,
+      "items": 20
+    }
+  ],
+  "world": [
+    {
+      "id": "kphkvq",
+      "section": "world",
+      "headline": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+          "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
+          "paywall": false,
+          "publishedAt": "2026-12-14T12:02:02.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "On G20 Sidelines, Melania Trump Adopts New Cause: Nuclear Technology Education",
+          "url": "https://www.nytimes.com/2026/12/14/us/politics/melania-trump-g20-nuclear-technology.html",
+          "paywall": true,
+          "publishedAt": "2026-12-15T03:10:54.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-15T08:08:27.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Watch: Trump hosts G20 banquet dinner at Mar-a-Lago",
+          "url": "https://thehill.com/homenews/administration/6280443-watch-live-trump-hosts-g20-banquet-dinner-at-mar-a-lago/",
+          "paywall": false,
+          "publishedAt": "2026-12-15T01:06:37.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Brazil grabs Russian diesel after tankers abandon US coast as Trump-Putin deal crumbles",
+          "url": "https://www.foxnews.com/world/brazil-grabs-russian-diesel-tankers-abandon-us-coast-trump-putin-deal-crumbles",
+          "paywall": false,
+          "publishedAt": "2026-12-14T23:25:13.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Trump tells G20 leaders there are ‘a few I don’t respect even in the slightest’",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4834371/trump-g20-leaders-no-respect/",
+          "paywall": false,
+          "publishedAt": "2026-12-15T05:10:10.000Z"
+        }
+      ]
+    },
+    {
+      "id": "yx1c13",
+      "section": "world",
+      "headline": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+          "paywall": false,
+          "publishedAt": "2026-12-14T12:42:40.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
+          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+          "paywall": true,
+          "publishedAt": "2026-12-14T19:07:41.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-14T16:03:02.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Israel's new government approves powerful state inquiry into failures around the Oct. 7 attack",
+          "url": "https://thehill.com/policy/international/israel-inquiry-october-7-failures-hamas/",
+          "paywall": false,
+          "publishedAt": "2026-12-14T22:11:45.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Eisenkot's cabinet approves Oct 7 investigation over 3 years after terrorist attack",
+          "url": "https://www.foxnews.com/world/eisenkots-cabinet-approves-oct-7-investigation-3-years-after-terrorist-attack",
+          "paywall": false,
+          "publishedAt": "2026-12-14T14:04:03.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Netanyahu says Oct. 7 inquiry is a ‘political whitewash’",
+          "url": "https://www.washingtonexaminer.com/news/world/4833192/netanyahu-oct-7-inquiry-political-whitewash/",
+          "paywall": false,
+          "publishedAt": "2026-12-14T15:57:14.000Z"
+        }
+      ]
+    },
+    {
+      "id": "fblqlw",
+      "section": "world",
+      "headline": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+          "paywall": false,
+          "publishedAt": "2026-12-14T06:46:24.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Earthquake in Northwest China Kills at Least 62",
+          "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
+          "paywall": true,
+          "publishedAt": "2026-12-14T13:28:09.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-14T15:03:43.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Deadly earthquake rocks northwestern China, killing at least 61 as rescuers brave freezing temperatures",
+          "url": "https://www.foxnews.com/world/china-earthquake-kills-dozens-gansu-province-rescue-efforts",
+          "paywall": false,
+          "publishedAt": "2026-12-14T10:15:09.000Z"
+        }
+      ]
+    },
+    {
+      "id": "ciq3yz",
+      "section": "world",
+      "headline": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+          "paywall": false,
+          "publishedAt": "2026-12-14T19:04:49.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
+          "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
+          "paywall": true,
+          "publishedAt": "2026-12-14T23:23:23.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+          "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-15T04:14:31.000Z"
+        }
+      ]
+    },
+    {
+      "id": "5750qq",
+      "section": "world",
+      "headline": "Iran claims attack on Kuwait base used by US forces",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Iran claims attack on Kuwait base used by US forces",
+          "url": "https://thehill.com/policy/defense/6278516-iran-drone-strike-kuwait-base/",
+          "paywall": false,
+          "publishedAt": "2026-12-14T14:57:12.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "US fends off Iran strike on American forces in Kuwait at dawn after Hengam Island attack",
+          "url": "https://www.foxnews.com/world/us-fends-iran-strike-american-forces-kuwait-dawn-hengam-island-attack",
+          "paywall": false,
+          "publishedAt": "2026-12-14T22:26:54.000Z"
+        }
+      ]
+    }
+  ],
+  "us": [
+    {
+      "id": "1p1uufk",
+      "section": "us",
+      "headline": "US Supreme Court allows laws requiring schools to display the Ten Commandments",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
+          "paywall": false,
+          "publishedAt": "2026-12-14T22:01:23.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Supreme Court Declines Challenge to Laws Requiring Ten Commandments in Classrooms",
+          "url": "https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html",
+          "paywall": true,
+          "publishedAt": "2026-12-14T19:18:57.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "US Supreme Court allows laws requiring schools to display the Ten Commandments",
+          "url": "https://www.bbc.co.uk/news/articles/cq702ddk8w4xo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-14T23:16:22.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1szjj98",
+      "section": "us",
+      "headline": "California Supreme Court Poised to Block Newsom’s Death Row Commutations",
+      "leanings": [
+        "left",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "California Supreme Court Poised to Block Newsom’s Death Row Commutations",
+          "url": "https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html",
+          "paywall": true,
+          "publishedAt": "2026-12-15T03:36:39.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "California Supreme Court signals Newsom one vote short of death row commutations",
+          "url": "https://www.washingtonexaminer.com/news/justice/4834350/california-supreme-court-newsom-vote-death-row/",
+          "paywall": false,
+          "publishedAt": "2026-12-15T03:49:55.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1wfxjye",
+      "section": "us",
+      "headline": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Billionaire Warren Buffett leaves millions for longtime employees",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-14T23:27:58.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Warren Buffett’s will reveals massive gifts to family and longtime Berkshire Hathaway workers",
+          "url": "https://www.foxnews.com/us/warren-buffetts-reveals-massive-gifts-family-longtime-berkshire-hathaway-workers",
+          "paywall": false,
+          "publishedAt": "2026-12-15T02:53:03.000Z"
+        }
+      ]
+    },
+    {
+      "id": "7bb2ee",
+      "section": "us",
+      "headline": "Judge throws out classified leak case against former FBI boss James Comey",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Judge Deals Blow to Justice Dept. Effort to Indict James Comey Over Classified Leaks",
+          "url": "https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html",
+          "paywall": true,
+          "publishedAt": "2026-12-14T23:12:38.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Judge throws out classified leak case against former FBI boss James Comey",
+          "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-15T02:06:56.000Z"
+        }
+      ]
+    },
+    {
+      "id": "18743dp",
+      "section": "us",
+      "headline": "'Agency' is Merriam-Webster's word of the year - what does it mean?",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "'Agency' is Merriam-Webster's word of the year - what does it mean?",
+          "url": "https://www.bbc.co.uk/news/articles/cmg4690qy51po?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-14T14:20:27.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Merriam-Webster crowns ‘agency’ word of the year as AI stirs fears over who’s in control",
+          "url": "https://www.foxnews.com/us/merriam-webster-crowns-agency-word-year-ai-stirs-fears-over-whos-control",
+          "paywall": false,
+          "publishedAt": "2026-12-15T01:30:31.000Z"
+        }
+      ]
+    }
+  ]
+}
