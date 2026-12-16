@@ -1,0 +1,367 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T20:11:33.783Z",
+  "sources": [
+    {
+      "id": "npr",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "id": "nyt",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "id": "economist",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "id": "bbc",
+      "ok": true,
+      "items": 42
+    },
+    {
+      "id": "hill",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "id": "csm",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "id": "fox",
+      "ok": true,
+      "items": 37
+    },
+    {
+      "id": "examiner",
+      "ok": true,
+      "items": 20
+    }
+  ],
+  "world": [
+    {
+      "id": "316s5t",
+      "section": "world",
+      "headline": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+          "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+          "paywall": false,
+          "publishedAt": "2026-12-16T12:21:39.000Z"
+        },
+        {
+          "sourceId": "economist",
+          "name": "The Economist",
+          "leaning": "left",
+          "headline": "The big mouths of Donald Trump and Vladimir Putin",
+          "url": "https://www.economist.com/international/2026/12/15/the-big-mouths-of-donald-trump-and-vladimir-putin",
+          "paywall": true,
+          "publishedAt": "2026-12-15T21:49:10.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Why the Agent Who Shot Alex Pretti Was Charged With Murder",
+          "url": "https://www.nytimes.com/video/us/100000011344713/why-the-agent-who-shot-alex-pretti-was-charged-with-murder.html",
+          "paywall": true,
+          "publishedAt": "2026-12-16T18:47:06.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+          "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-16T19:26:16.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Rubio defends Lavrov chat after Russia shares photos",
+          "url": "https://thehill.com/policy/international/6284727-rubio-lavrov-g20-dinner-photos/",
+          "paywall": false,
+          "publishedAt": "2026-12-16T16:05:07.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Zelenskyy offers to 'go out' if Putin ends war as Trump pushes for Ukraine election",
+          "url": "https://www.foxnews.com/world/zelenskyy-offers-go-out-putin-ends-war-trump-pushes-ukraine-election",
+          "paywall": false,
+          "publishedAt": "2026-12-15T23:18:47.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Five takeaways from the G20 summit: Russia, AI, tariffs, and more",
+          "url": "https://www.washingtonexaminer.com/news/world/4835767/g20-summit-takeaways-russia-ai-tariffs/",
+          "paywall": false,
+          "publishedAt": "2026-12-16T14:41:59.000Z"
+        }
+      ]
+    },
+    {
+      "id": "m2hj4h",
+      "section": "world",
+      "headline": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
+          "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
+          "paywall": true,
+          "publishedAt": "2026-12-16T15:38:52.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-16T14:22:58.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Russia and Ukraine conduct their biggest prisoner swap as Witkoff and Kushner look on",
+          "url": "https://www.washingtonexaminer.com/news/world/4835972/russia-ukraine-prisoner-swap-witkoff-kushner/",
+          "paywall": false,
+          "publishedAt": "2026-12-16T16:11:17.000Z"
+        }
+      ]
+    },
+    {
+      "id": "8ory1u",
+      "section": "world",
+      "headline": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Israeli Fire Kills Two Peacekeepers in Southern Syria, U.N. Says",
+          "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
+          "paywall": true,
+          "publishedAt": "2026-12-16T17:23:37.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-16T19:24:43.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1rignpc",
+      "section": "world",
+      "headline": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
+          "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
+          "paywall": true,
+          "publishedAt": "2026-12-16T14:04:56.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+          "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-16T16:02:12.000Z"
+        }
+      ]
+    },
+    {
+      "id": "11fva0v",
+      "section": "world",
+      "headline": "Zelensky says he'd be willing to step down if it would end war",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Zelensky says he'd be willing to step down if it would end war",
+          "url": "https://thehill.com/policy/international/6284038-volodymyr-zelensky-russia-ukraine-war-elections-step-down/",
+          "paywall": false,
+          "publishedAt": "2026-12-16T12:53:35.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Zelensky offers to step down if it secures peace with Russia: ‘I’m ready yesterday’",
+          "url": "https://www.washingtonexaminer.com/news/world/4835600/zelensky-offers-step-down-russia-peace-deal/",
+          "paywall": false,
+          "publishedAt": "2026-12-16T00:39:23.000Z"
+        }
+      ]
+    }
+  ],
+  "us": [
+    {
+      "id": "xwelkq",
+      "section": "us",
+      "headline": "New York attorney general opens probe into Nvidia scandal",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "New York attorney general opens probe into Nvidia scandal",
+          "url": "https://thehill.com/homenews/state-watch/6285220-new-york-investigation-nvidia-jensen-huang/",
+          "paywall": false,
+          "publishedAt": "2026-12-16T18:12:04.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Letitia James opens New York investigation into Nvidia and Jensen Huang scandal",
+          "url": "https://www.washingtonexaminer.com/news/justice/4836202/letitia-james-new-york-investigation-nvidia-jensen-huang-scandal/",
+          "paywall": false,
+          "publishedAt": "2026-12-16T19:31:07.000Z"
+        }
+      ]
+    },
+    {
+      "id": "103cshf",
+      "section": "us",
+      "headline": "Florida couple charged after pet raccoon kills baby at nursery",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Florida couple charged after pet raccoon kills baby at nursery",
+          "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-16T17:46:06.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Florida home daycare operator, jail deputy husband charged after 20-pound pet raccoon kills 4-month-old girl",
+          "url": "https://www.foxnews.com/us/florida-daycare-operator-jail-deputy-husband-charged-after-20-pound-pet-raccoon-kills-4-month-old-girl",
+          "paywall": false,
+          "publishedAt": "2026-12-15T18:27:22.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1fthar0",
+      "section": "us",
+      "headline": "Stolen Nvidia Chips Worth $200 Million Are Recovered in Southern California",
+      "leanings": [
+        "left",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Stolen Nvidia Chips Worth $200 Million Are Recovered in Southern California",
+          "url": "https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html",
+          "paywall": true,
+          "publishedAt": "2026-12-16T11:35:24.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Over $200 million in stolen Nvidia chips recovered from trailers in California",
+          "url": "https://www.washingtonexaminer.com/news/crime/4835992/200-million-stolen-nvidia-chips-recovered-trailer-california-technology-hub-near-los-angeles/",
+          "paywall": false,
+          "publishedAt": "2026-12-16T17:32:27.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1ld7p5",
+      "section": "us",
+      "headline": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll",
+          "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html",
+          "paywall": true,
+          "publishedAt": "2026-12-16T17:32:11.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-16T16:54:50.000Z"
+        }
+      ]
+    }
+  ]
+}
