@@ -1,26 +1,26 @@
 {
   "date": "2026-12-15",
-  "generatedAt": "2026-12-15T08:21:39.286Z",
+  "generatedAt": "2026-12-16T04:57:58.511Z",
   "sources": [
     {
       "id": "npr",
       "ok": true,
-      "items": 17
+      "items": 19
     },
     {
       "id": "nyt",
       "ok": true,
-      "items": 62
+      "items": 77
     },
     {
       "id": "economist",
       "ok": true,
-      "items": 1
+      "items": 4
     },
     {
       "id": "bbc",
       "ok": true,
-      "items": 36
+      "items": 47
     },
     {
       "id": "hill",
@@ -35,7 +35,7 @@
     {
       "id": "fox",
       "ok": true,
-      "items": 34
+      "items": 41
     },
     {
       "id": "examiner",
@@ -45,9 +45,9 @@
   ],
   "world": [
     {
-      "id": "kphkvq",
+      "id": "1n0qcvs",
       "section": "world",
-      "headline": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "headline": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
       "leanings": [
         "left",
         "center",
@@ -58,62 +58,62 @@
           "sourceId": "npr",
           "name": "NPR",
           "leaning": "left",
-          "headline": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
-          "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
+          "headline": "Takeaways from the Trump-hosted G20 summit",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
           "paywall": false,
-          "publishedAt": "2026-12-14T12:02:02.000Z"
+          "publishedAt": "2026-12-15T17:01:00.000Z"
         },
         {
           "sourceId": "nyt",
           "name": "The New York Times",
           "leaning": "left",
-          "headline": "On G20 Sidelines, Melania Trump Adopts New Cause: Nuclear Technology Education",
-          "url": "https://www.nytimes.com/2026/12/14/us/politics/melania-trump-g20-nuclear-technology.html",
+          "headline": "G20 Live Updates: Trump Ends Summit With Criticism of Zelensky and Dinner With Xi",
+          "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
           "paywall": true,
-          "publishedAt": "2026-12-15T03:10:54.000Z"
+          "publishedAt": "2026-12-16T04:47:29.000Z"
         },
         {
           "sourceId": "bbc",
           "name": "BBC News",
           "leaning": "center",
-          "headline": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+          "headline": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
           "paywall": false,
-          "publishedAt": "2026-12-15T08:08:27.000Z"
+          "publishedAt": "2026-12-16T04:49:00.000Z"
         },
         {
           "sourceId": "hill",
           "name": "The Hill",
           "leaning": "center",
-          "headline": "Watch: Trump hosts G20 banquet dinner at Mar-a-Lago",
-          "url": "https://thehill.com/homenews/administration/6280443-watch-live-trump-hosts-g20-banquet-dinner-at-mar-a-lago/",
+          "headline": "Trump underlines G20 divide over Ukraine with closing shots at Zelensky",
+          "url": "https://thehill.com/homenews/administration/6283582-g20-trump-russia-ukraine-zelensky/",
           "paywall": false,
-          "publishedAt": "2026-12-15T01:06:37.000Z"
+          "publishedAt": "2026-12-16T00:23:44.000Z"
         },
         {
           "sourceId": "fox",
           "name": "Fox News",
           "leaning": "right",
-          "headline": "Brazil grabs Russian diesel after tankers abandon US coast as Trump-Putin deal crumbles",
-          "url": "https://www.foxnews.com/world/brazil-grabs-russian-diesel-tankers-abandon-us-coast-trump-putin-deal-crumbles",
+          "headline": "Zelenskyy offers to 'go out' if Putin ends war as Trump pushes for Ukraine election",
+          "url": "https://www.foxnews.com/world/zelenskyy-offers-go-out-putin-ends-war-trump-pushes-ukraine-election",
           "paywall": false,
-          "publishedAt": "2026-12-14T23:25:13.000Z"
+          "publishedAt": "2026-12-15T23:18:47.000Z"
         },
         {
           "sourceId": "examiner",
           "name": "Washington Examiner",
           "leaning": "right",
-          "headline": "Trump tells G20 leaders there are ‘a few I don’t respect even in the slightest’",
-          "url": "https://www.washingtonexaminer.com/news/white-house/4834371/trump-g20-leaders-no-respect/",
+          "headline": "G20 leaders rally around international AI regulations as Trump and Xi discuss guardrails",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4835518/g20-international-ai-guardrails-trump-xi-and-other-world-leaders-social-compact/",
           "paywall": false,
-          "publishedAt": "2026-12-15T05:10:10.000Z"
+          "publishedAt": "2026-12-15T23:39:34.000Z"
         }
       ]
     },
     {
-      "id": "yx1c13",
+      "id": "zedupf",
       "section": "world",
-      "headline": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "headline": "Venezuela pardons more than 1,000 people detained over political protests",
       "leanings": [
         "left",
         "center",
@@ -121,106 +121,31 @@
       ],
       "outlets": [
         {
-          "sourceId": "npr",
-          "name": "NPR",
-          "leaning": "left",
-          "headline": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
-          "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
-          "paywall": false,
-          "publishedAt": "2026-12-14T12:42:40.000Z"
-        },
-        {
           "sourceId": "nyt",
           "name": "The New York Times",
           "leaning": "left",
-          "headline": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
-          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+          "headline": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
+          "url": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
           "paywall": true,
-          "publishedAt": "2026-12-14T19:07:41.000Z"
+          "publishedAt": "2026-12-15T16:20:26.000Z"
         },
         {
           "sourceId": "bbc",
           "name": "BBC News",
           "leaning": "center",
-          "headline": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+          "headline": "Venezuela pardons more than 1,000 people detained over political protests",
+          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
           "paywall": false,
-          "publishedAt": "2026-12-14T16:03:02.000Z"
-        },
-        {
-          "sourceId": "hill",
-          "name": "The Hill",
-          "leaning": "center",
-          "headline": "Israel's new government approves powerful state inquiry into failures around the Oct. 7 attack",
-          "url": "https://thehill.com/policy/international/israel-inquiry-october-7-failures-hamas/",
-          "paywall": false,
-          "publishedAt": "2026-12-14T22:11:45.000Z"
+          "publishedAt": "2026-12-15T11:21:45.000Z"
         },
         {
           "sourceId": "fox",
           "name": "Fox News",
           "leaning": "right",
-          "headline": "Eisenkot's cabinet approves Oct 7 investigation over 3 years after terrorist attack",
-          "url": "https://www.foxnews.com/world/eisenkots-cabinet-approves-oct-7-investigation-3-years-after-terrorist-attack",
+          "headline": "María Corina Machado declares ‘infinite victory’ as Venezuela pardons over 1,000 detainees",
+          "url": "https://www.foxnews.com/world/maria-corina-machado-declares-infinite-victory-venezuela-pardons-over-1000-detainees",
           "paywall": false,
-          "publishedAt": "2026-12-14T14:04:03.000Z"
-        },
-        {
-          "sourceId": "examiner",
-          "name": "Washington Examiner",
-          "leaning": "right",
-          "headline": "Netanyahu says Oct. 7 inquiry is a ‘political whitewash’",
-          "url": "https://www.washingtonexaminer.com/news/world/4833192/netanyahu-oct-7-inquiry-political-whitewash/",
-          "paywall": false,
-          "publishedAt": "2026-12-14T15:57:14.000Z"
-        }
-      ]
-    },
-    {
-      "id": "fblqlw",
-      "section": "world",
-      "headline": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "leanings": [
-        "left",
-        "center",
-        "right"
-      ],
-      "outlets": [
-        {
-          "sourceId": "npr",
-          "name": "NPR",
-          "leaning": "left",
-          "headline": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
-          "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
-          "paywall": false,
-          "publishedAt": "2026-12-14T06:46:24.000Z"
-        },
-        {
-          "sourceId": "nyt",
-          "name": "The New York Times",
-          "leaning": "left",
-          "headline": "Earthquake in Northwest China Kills at Least 62",
-          "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
-          "paywall": true,
-          "publishedAt": "2026-12-14T13:28:09.000Z"
-        },
-        {
-          "sourceId": "bbc",
-          "name": "BBC News",
-          "leaning": "center",
-          "headline": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-          "paywall": false,
-          "publishedAt": "2026-12-14T15:03:43.000Z"
-        },
-        {
-          "sourceId": "fox",
-          "name": "Fox News",
-          "leaning": "right",
-          "headline": "Deadly earthquake rocks northwestern China, killing at least 61 as rescuers brave freezing temperatures",
-          "url": "https://www.foxnews.com/world/china-earthquake-kills-dozens-gansu-province-rescue-efforts",
-          "paywall": false,
-          "publishedAt": "2026-12-14T10:15:09.000Z"
+          "publishedAt": "2026-12-15T22:27:49.000Z"
         }
       ]
     },
@@ -249,7 +174,7 @@
           "headline": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
           "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
           "paywall": true,
-          "publishedAt": "2026-12-14T23:23:23.000Z"
+          "publishedAt": "2026-12-14T23:23:24.000Z"
         },
         {
           "sourceId": "bbc",
@@ -263,149 +188,83 @@
       ]
     },
     {
-      "id": "5750qq",
+      "id": "1urpu3m",
       "section": "world",
-      "headline": "Iran claims attack on Kuwait base used by US forces",
+      "headline": "Rubio and Witkoff Appear Split on Russia’s Intentions for Ukraine",
       "leanings": [
-        "center",
+        "left",
         "right"
       ],
       "outlets": [
         {
-          "sourceId": "hill",
-          "name": "The Hill",
-          "leaning": "center",
-          "headline": "Iran claims attack on Kuwait base used by US forces",
-          "url": "https://thehill.com/policy/defense/6278516-iran-drone-strike-kuwait-base/",
-          "paywall": false,
-          "publishedAt": "2026-12-14T14:57:12.000Z"
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Rubio and Witkoff Appear Split on Russia’s Intentions for Ukraine",
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-advisers-split-ukraine.html",
+          "paywall": true,
+          "publishedAt": "2026-12-15T23:52:48.000Z"
         },
         {
-          "sourceId": "fox",
-          "name": "Fox News",
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
           "leaning": "right",
-          "headline": "US fends off Iran strike on American forces in Kuwait at dawn after Hengam Island attack",
-          "url": "https://www.foxnews.com/world/us-fends-iran-strike-american-forces-kuwait-dawn-hengam-island-attack",
+          "headline": "Witkoff and Kushner refuse to call Russian invasion of Ukraine an ‘illegal’ act: ‘They each have an explanation’",
+          "url": "https://www.washingtonexaminer.com/news/world/4834919/steve-witkoff-jared-kushner-refuse-call-russian-invasion-ukraine-illegal/",
           "paywall": false,
-          "publishedAt": "2026-12-14T22:26:54.000Z"
+          "publishedAt": "2026-12-15T19:49:57.000Z"
+        }
+      ]
+    },
+    {
+      "id": "11kq4c4",
+      "section": "world",
+      "headline": "Israeli state inquiry into Oct. 7 to examine more than a decade of policy decisions",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
+          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+          "paywall": true,
+          "publishedAt": "2026-12-14T19:07:41.000Z"
+        },
+        {
+          "sourceId": "csm",
+          "name": "The Christian Science Monitor",
+          "leaning": "center",
+          "headline": "Israeli state inquiry into Oct. 7 to examine more than a decade of policy decisions",
+          "url": "https://www.csmonitor.com/World/Middle-East/2026/1215/oct-7-israel-hamas-inquiry-eisenkot-netanyahu?icid=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-15T23:17:48.000Z"
         }
       ]
     }
   ],
   "us": [
     {
-      "id": "1p1uufk",
-      "section": "us",
-      "headline": "US Supreme Court allows laws requiring schools to display the Ten Commandments",
-      "leanings": [
-        "left",
-        "center"
-      ],
-      "outlets": [
-        {
-          "sourceId": "npr",
-          "name": "NPR",
-          "leaning": "left",
-          "headline": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
-          "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
-          "paywall": false,
-          "publishedAt": "2026-12-14T22:01:23.000Z"
-        },
-        {
-          "sourceId": "nyt",
-          "name": "The New York Times",
-          "leaning": "left",
-          "headline": "Supreme Court Declines Challenge to Laws Requiring Ten Commandments in Classrooms",
-          "url": "https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html",
-          "paywall": true,
-          "publishedAt": "2026-12-14T19:18:57.000Z"
-        },
-        {
-          "sourceId": "bbc",
-          "name": "BBC News",
-          "leaning": "center",
-          "headline": "US Supreme Court allows laws requiring schools to display the Ten Commandments",
-          "url": "https://www.bbc.co.uk/news/articles/cq702ddk8w4xo?at_medium=RSS&at_campaign=rss",
-          "paywall": false,
-          "publishedAt": "2026-12-14T23:16:22.000Z"
-        }
-      ]
-    },
-    {
-      "id": "1szjj98",
-      "section": "us",
-      "headline": "California Supreme Court Poised to Block Newsom’s Death Row Commutations",
-      "leanings": [
-        "left",
-        "right"
-      ],
-      "outlets": [
-        {
-          "sourceId": "nyt",
-          "name": "The New York Times",
-          "leaning": "left",
-          "headline": "California Supreme Court Poised to Block Newsom’s Death Row Commutations",
-          "url": "https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html",
-          "paywall": true,
-          "publishedAt": "2026-12-15T03:36:39.000Z"
-        },
-        {
-          "sourceId": "examiner",
-          "name": "Washington Examiner",
-          "leaning": "right",
-          "headline": "California Supreme Court signals Newsom one vote short of death row commutations",
-          "url": "https://www.washingtonexaminer.com/news/justice/4834350/california-supreme-court-newsom-vote-death-row/",
-          "paywall": false,
-          "publishedAt": "2026-12-15T03:49:55.000Z"
-        }
-      ]
-    },
-    {
-      "id": "1wfxjye",
-      "section": "us",
-      "headline": "Billionaire Warren Buffett leaves millions for longtime employees",
-      "leanings": [
-        "center",
-        "right"
-      ],
-      "outlets": [
-        {
-          "sourceId": "bbc",
-          "name": "BBC News",
-          "leaning": "center",
-          "headline": "Billionaire Warren Buffett leaves millions for longtime employees",
-          "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-          "paywall": false,
-          "publishedAt": "2026-12-14T23:27:58.000Z"
-        },
-        {
-          "sourceId": "fox",
-          "name": "Fox News",
-          "leaning": "right",
-          "headline": "Warren Buffett’s will reveals massive gifts to family and longtime Berkshire Hathaway workers",
-          "url": "https://www.foxnews.com/us/warren-buffetts-reveals-massive-gifts-family-longtime-berkshire-hathaway-workers",
-          "paywall": false,
-          "publishedAt": "2026-12-15T02:53:03.000Z"
-        }
-      ]
-    },
-    {
       "id": "7bb2ee",
       "section": "us",
       "headline": "Judge throws out classified leak case against former FBI boss James Comey",
       "leanings": [
         "left",
-        "center"
+        "center",
+        "right"
       ],
       "outlets": [
         {
           "sourceId": "nyt",
           "name": "The New York Times",
           "leaning": "left",
-          "headline": "Judge Deals Blow to Justice Dept. Effort to Indict James Comey Over Classified Leaks",
-          "url": "https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html",
+          "headline": "Before Judge Dismissed Charges, a Grand Jury Also Rejected Efforts to Indict Comey",
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.html",
           "paywall": true,
-          "publishedAt": "2026-12-14T23:12:38.000Z"
+          "publishedAt": "2026-12-15T22:39:43.000Z"
         },
         {
           "sourceId": "bbc",
@@ -415,35 +274,170 @@
           "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss",
           "paywall": false,
           "publishedAt": "2026-12-15T02:06:56.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Grand jury rejected Comey indictment in classified leak case",
+          "url": "https://thehill.com/regulation/court-battles/6283812-grand-jury-rejects-comey-indictment/",
+          "paywall": false,
+          "publishedAt": "2026-12-16T02:24:49.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Grand jury declines to indict James Comey over alleged leak to New York Times",
+          "url": "https://www.washingtonexaminer.com/news/justice/4835480/grand-jury-declines-to-indict-james-comey-over-alleged-leak-to-new-york-times/",
+          "paywall": false,
+          "publishedAt": "2026-12-15T23:19:59.000Z"
         }
       ]
     },
     {
-      "id": "18743dp",
+      "id": "1rifx8a",
       "section": "us",
-      "headline": "'Agency' is Merriam-Webster's word of the year - what does it mean?",
+      "headline": "US immigration agent charged with murder over Alex Pretti shooting",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "5 Takeaways on the Charges in Alex Pretti’s Death",
+          "url": "https://www.nytimes.com/2026/12/15/us/pretti-shooting-minnesota-jesus-ochoa-charges.html",
+          "paywall": true,
+          "publishedAt": "2026-12-16T03:30:53.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "US immigration agent charged with murder over Alex Pretti shooting",
+          "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-16T00:07:01.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Florida sheriff says no charges in death of newly elected commissioner’s son killed while camping",
+          "url": "https://www.foxnews.com/us/florida-sheriff-says-no-charges-death-newly-elected-commissioners-son-killed-while-camping",
+          "paywall": false,
+          "publishedAt": "2026-12-16T01:15:30.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1j6y271",
+      "section": "us",
+      "headline": "House passes Protect College Sports Act, sending bill back to Senate",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "House Revives College Sports Bill, but Its Fate Remains Uncertain",
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/house-revives-college-sports-bill.html",
+          "paywall": true,
+          "publishedAt": "2026-12-16T01:49:03.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "House passes Protect College Sports Act, sending bill back to Senate",
+          "url": "https://thehill.com/homenews/house/6283784-house-passes-protect-college-sports-ncaa/",
+          "paywall": false,
+          "publishedAt": "2026-12-16T01:49:47.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "House sends Trump-backed college sports overhaul back to Senate",
+          "url": "https://www.washingtonexaminer.com/news/house/4835602/house-trump-college-sports-overhaul-senate/",
+          "paywall": false,
+          "publishedAt": "2026-12-16T02:55:43.000Z"
+        }
+      ]
+    },
+    {
+      "id": "127aii0",
+      "section": "us",
+      "headline": "Teenager pleads not guilty to murder of Liang Jie Cai in New York subway attack",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "New York City subway attack arraignment",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078287/new-york-city-subway-attack-arraignment",
+          "paywall": false,
+          "publishedAt": "2026-12-15T09:11:02.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Teenager pleads not guilty to murder of Liang Jie Cai in New York subway attack",
+          "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-14T22:25:15.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Brave New York City subway riders form human shield around teen being yelled at by unstable man",
+          "url": "https://www.foxnews.com/us/brave-new-york-city-subway-riders-form-human-shield-around-teen-being-yelled-unstable-man",
+          "paywall": false,
+          "publishedAt": "2026-12-15T13:27:09.000Z"
+        }
+      ]
+    },
+    {
+      "id": "q236e4",
+      "section": "us",
+      "headline": "Paul calls Vance a 'sad sack,' accuses him of being 'softer on socialism'",
       "leanings": [
         "center",
         "right"
       ],
       "outlets": [
         {
-          "sourceId": "bbc",
-          "name": "BBC News",
+          "sourceId": "hill",
+          "name": "The Hill",
           "leaning": "center",
-          "headline": "'Agency' is Merriam-Webster's word of the year - what does it mean?",
-          "url": "https://www.bbc.co.uk/news/articles/cmg4690qy51po?at_medium=RSS&at_campaign=rss",
+          "headline": "Paul calls Vance a 'sad sack,' accuses him of being 'softer on socialism'",
+          "url": "https://thehill.com/homenews/senate/6283869-rand-paul-vance-socialism-clash/",
           "paywall": false,
-          "publishedAt": "2026-12-14T14:20:27.000Z"
+          "publishedAt": "2026-12-16T03:56:23.000Z"
         },
         {
-          "sourceId": "fox",
-          "name": "Fox News",
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
           "leaning": "right",
-          "headline": "Merriam-Webster crowns ‘agency’ word of the year as AI stirs fears over who’s in control",
-          "url": "https://www.foxnews.com/us/merriam-webster-crowns-agency-word-year-ai-stirs-fears-over-whos-control",
+          "headline": "Rand Paul calls Vance a ‘sad sack’ in early 2028 jab on socialism",
+          "url": "https://www.washingtonexaminer.com/news/senate/4835497/rand-paul-jabs-jd-vance-socialism-early-2028-preview/",
           "paywall": false,
-          "publishedAt": "2026-12-15T01:30:31.000Z"
+          "publishedAt": "2026-12-15T23:23:08.000Z"
         }
       ]
     }
