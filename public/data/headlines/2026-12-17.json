@@ -1,0 +1,480 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T17:07:41.429Z",
+  "sources": [
+    {
+      "id": "npr",
+      "ok": true,
+      "items": 19
+    },
+    {
+      "id": "nyt",
+      "ok": true,
+      "items": 69
+    },
+    {
+      "id": "economist",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "id": "bbc",
+      "ok": true,
+      "items": 38
+    },
+    {
+      "id": "hill",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "id": "csm",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "id": "fox",
+      "ok": true,
+      "items": 36
+    },
+    {
+      "id": "examiner",
+      "ok": true,
+      "items": 20
+    }
+  ],
+  "world": [
+    {
+      "id": "1wdo05l",
+      "section": "world",
+      "headline": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+          "paywall": false,
+          "publishedAt": "2026-12-16T06:48:18.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Witnessing a Russia-Ukraine Prisoner Swap",
+          "url": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
+          "paywall": true,
+          "publishedAt": "2026-12-17T17:02:13.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+          "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-17T00:30:57.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Trump thanks Putin, Zelensky, envoys for largest prisoner swap of Ukraine war",
+          "url": "https://thehill.com/policy/international/6286587-trump-largest-russia-ukraine-prisoner-swap/",
+          "paywall": false,
+          "publishedAt": "2026-12-17T01:57:39.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Russia and Ukraine conduct their biggest prisoner swap as Witkoff and Kushner look on",
+          "url": "https://www.washingtonexaminer.com/news/world/4835972/russia-ukraine-prisoner-swap-witkoff-kushner/",
+          "paywall": false,
+          "publishedAt": "2026-12-16T16:11:17.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1f41g8p",
+      "section": "world",
+      "headline": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
+          "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+          "paywall": true,
+          "publishedAt": "2026-12-17T14:01:48.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
+          "url": "https://thehill.com/policy/international/uk-andy-burnham-house-of-lords/",
+          "paywall": false,
+          "publishedAt": "2026-12-17T15:47:40.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Burnham reveals plan to abolish House of Lords in dramatic list of reforms",
+          "url": "https://www.washingtonexaminer.com/news/world/4837473/burnham-reveal-plan-abolish-house-of-lords/",
+          "paywall": false,
+          "publishedAt": "2026-12-17T14:13:03.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1g9p1u0",
+      "section": "world",
+      "headline": "Trump officials 'yukking it up with Lavrov at Mar-a-Lago was a revolting spectacle': WSJ editorial board",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says",
+          "url": "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html",
+          "paywall": true,
+          "publishedAt": "2026-12-17T15:31:27.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Trump officials 'yukking it up with Lavrov at Mar-a-Lago was a revolting spectacle': WSJ editorial board",
+          "url": "https://thehill.com/policy/international/6285620-wsj-criticizes-trump-lavrov-g20/",
+          "paywall": false,
+          "publishedAt": "2026-12-16T19:49:58.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Huckabee meets new Israeli PM Eisenkot ahead of high-stakes Mar-a-Lago talks with Trump",
+          "url": "https://www.foxnews.com/world/huckabee-meets-new-israeli-pm-eisenkot-high-stakes-mar-a-lago-talks-trump",
+          "paywall": false,
+          "publishedAt": "2026-12-16T23:14:34.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1a62t6y",
+      "section": "world",
+      "headline": "Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says",
+      "leanings": [
+        "left",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says",
+          "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
+          "paywall": true,
+          "publishedAt": "2026-12-16T21:15:51.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Israeli forces fire into Syria compound 'by mistake,' killing four UN peacekeepers",
+          "url": "https://www.foxnews.com/world/israeli-forces-fire-syria-compound-by-mistake-killing-four-un-peacekeepers",
+          "paywall": false,
+          "publishedAt": "2026-12-16T22:36:49.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Israeli military admits to accidentally killing four UN peacekeepers in Syrian strike",
+          "url": "https://www.washingtonexaminer.com/news/world/4837735/israeli-military-admits-accidentally-killed-four-un-peacekeeper-syria-strike/",
+          "paywall": false,
+          "publishedAt": "2026-12-17T16:59:39.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1254576",
+      "section": "world",
+      "headline": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
+          "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
+          "paywall": true,
+          "publishedAt": "2026-12-17T15:03:19.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+          "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-17T06:22:05.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Trump says Amazon, Microsoft will sign AI accord",
+          "url": "https://thehill.com/policy/technology/6287907-amazon-microsoft-sign-white-house-ai-accord/",
+          "paywall": false,
+          "publishedAt": "2026-12-17T16:27:25.000Z"
+        }
+      ]
+    }
+  ],
+  "us": [
+    {
+      "id": "mlz0xb",
+      "section": "us",
+      "headline": "What's in the new Epstein bill and why is Trump trying to block it?",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+          "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+          "paywall": false,
+          "publishedAt": "2026-12-17T12:13:24.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
+          "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
+          "paywall": true,
+          "publishedAt": "2026-12-17T16:45:28.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "What's in the new Epstein bill and why is Trump trying to block it?",
+          "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-17T10:59:20.000Z"
+        },
+        {
+          "sourceId": "csm",
+          "name": "The Christian Science Monitor",
+          "leaning": "center",
+          "headline": "Bipartisan aviation safety bill heads to Trump’s desk",
+          "url": "https://www.csmonitor.com/USA/Politics/2026/1217/aviation-safety-bill-rotor-act?icid=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-17T13:40:37.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Live updates: House overrides Trump veto on Epstein bill; Lutnick clashes with Senate Republicans, Democrats",
+          "url": "https://thehill.com/homenews/administration/6286684-live-updates-lutnick-senate-banking-trump-epstein-veto/",
+          "paywall": false,
+          "publishedAt": "2026-12-17T16:49:00.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Trump’s Iran blockade nears crucial deadline as Tehran scrambles to keep regime afloat",
+          "url": "https://www.foxnews.com/world/trumps-iran-blockade-nears-crucial-deadline-tehran-scrambles-keep-regime-afloat",
+          "paywall": false,
+          "publishedAt": "2026-12-16T14:15:48.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Here are the five House Republicans who voted against overriding Trump’s Epstein veto",
+          "url": "https://www.washingtonexaminer.com/news/house/4837769/five-house-republicans-who-voted-against-overriding-trump-epstein-veto/",
+          "paywall": false,
+          "publishedAt": "2026-12-17T17:02:56.000Z"
+        }
+      ]
+    },
+    {
+      "id": "316s5t",
+      "section": "us",
+      "headline": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+          "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+          "paywall": false,
+          "publishedAt": "2026-12-16T12:21:39.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Why the Agent Who Shot Alex Pretti Was Charged With Murder",
+          "url": "https://www.nytimes.com/video/us/100000011344713/why-the-agent-who-shot-alex-pretti-was-charged-with-murder.html",
+          "paywall": true,
+          "publishedAt": "2026-12-16T21:26:03.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+          "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-16T19:26:16.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Minnesota prosecutor who charged Border Patrol agent drew outrage over no-prison plea deals in murder cases",
+          "url": "https://www.foxnews.com/us/minnesota-prosecutor-charged-border-agent-drew-outrage-no-prison-plea-deals-murder-cases",
+          "paywall": false,
+          "publishedAt": "2026-12-17T11:00:34.000Z"
+        }
+      ]
+    },
+    {
+      "id": "i1hmvu",
+      "section": "us",
+      "headline": "6 Fatal Shootings by Immigration Agents: Where the Local Cases Stand",
+      "leanings": [
+        "left",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "6 Fatal Shootings by Immigration Agents: Where the Local Cases Stand",
+          "url": "https://www.nytimes.com/2026/12/16/us/what-to-know-investigations-ice-agents-immigration.html",
+          "paywall": true,
+          "publishedAt": "2026-12-16T20:58:32.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "San Francisco woman threatened to kill off-duty federal agent before fatal shooting, video shows",
+          "url": "https://www.foxnews.com/us/san-francisco-woman-threatened-kill-off-duty-federal-agent-fatal-shooting-video-shows",
+          "paywall": false,
+          "publishedAt": "2026-12-16T15:20:04.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Rob Bonta declines to investigate shooting of San Francisco teacher by off-duty customs officer",
+          "url": "https://www.washingtonexaminer.com/news/justice/4837560/rob-bonta-olivia-kim-quinn-shooting/",
+          "paywall": false,
+          "publishedAt": "2026-12-17T16:48:37.000Z"
+        }
+      ]
+    },
+    {
+      "id": "t309jc",
+      "section": "us",
+      "headline": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+          "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-17T02:23:09.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Warren accuses Lutnick of profiting off Nvidia while Commerce secretary",
+          "url": "https://www.washingtonexaminer.com/news/senate/4837797/warren-accuses-lutnick-profiting-nvidia/",
+          "paywall": false,
+          "publishedAt": "2026-12-17T16:56:17.000Z"
+        }
+      ]
+    },
+    {
+      "id": "a6cdky",
+      "section": "us",
+      "headline": "Learjet That Crashed in Florida Plunged at 50,000 Feet a Minute, Investigators Say",
+      "leanings": [
+        "left",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Learjet That Crashed in Florida Plunged at 50,000 Feet a Minute, Investigators Say",
+          "url": "https://www.nytimes.com/2026/12/17/us/learjet-plane-crash-florida-ntsb-report.html",
+          "paywall": true,
+          "publishedAt": "2026-12-17T16:53:22.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Florida Learjet plunged at more than 50,000 feet per minute before deadly crash: NTSB",
+          "url": "https://www.foxnews.com/us/florida-learjet-plunged-50000-feet-per-minute-deadly-crash-ntsb",
+          "paywall": false,
+          "publishedAt": "2026-12-17T05:03:04.000Z"
+        }
+      ]
+    }
+  ]
+}
