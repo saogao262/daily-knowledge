@@ -1,0 +1,433 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T16:38:37.069Z",
+  "sources": [
+    {
+      "id": "npr",
+      "ok": true,
+      "items": 19
+    },
+    {
+      "id": "nyt",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "id": "economist",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "id": "bbc",
+      "ok": true,
+      "items": 36
+    },
+    {
+      "id": "hill",
+      "ok": true,
+      "items": 25
+    },
+    {
+      "id": "csm",
+      "ok": true,
+      "items": 7
+    },
+    {
+      "id": "fox",
+      "ok": true,
+      "items": 33
+    },
+    {
+      "id": "examiner",
+      "ok": true,
+      "items": 18
+    }
+  ],
+  "world": [
+    {
+      "id": "1f41g8p",
+      "section": "world",
+      "headline": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Britain's prime minister proposes abolishing the unelected House of Lords",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+          "paywall": false,
+          "publishedAt": "2026-12-18T09:06:24.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
+          "paywall": true,
+          "publishedAt": "2026-12-18T16:34:16.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
+          "url": "https://thehill.com/policy/international/uk-andy-burnham-house-of-lords/",
+          "paywall": false,
+          "publishedAt": "2026-12-17T15:47:40.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "UK prime minister proposes abolishing centuries-old chamber of parliament",
+          "url": "https://www.foxnews.com/world/uk-prime-minister-proposes-abolishing-centuries-old-chamber-parliament",
+          "paywall": false,
+          "publishedAt": "2026-12-17T16:10:37.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Andy Burnham says ‘Britain can’t be a museum state’ as he defends idea to abolish House of Lords",
+          "url": "https://www.washingtonexaminer.com/news/world/4839133/andy-burnham-defends-idea-abolish-house-of-lords/",
+          "paywall": false,
+          "publishedAt": "2026-12-18T15:06:52.000Z"
+        }
+      ]
+    },
+    {
+      "id": "wf96ld",
+      "section": "world",
+      "headline": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "The EU fines TikTok $2 billion over its 'addictive' design",
+          "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+          "paywall": false,
+          "publishedAt": "2026-12-17T22:09:22.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "TikTok fined €1.9bn and told to stop 'addictive features'",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-17T14:03:48.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "EU fines TikTok $2B over ‘addictive design’",
+          "url": "https://thehill.com/policy/technology/6288573-eu-fines-tiktok-billions-addictive/",
+          "paywall": false,
+          "publishedAt": "2026-12-17T19:21:47.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "EU slaps TikTok with $2 billion fine for allegedly breaking law with ‘addictive’ features",
+          "url": "https://www.washingtonexaminer.com/news/world/4837681/eu-slap-tiktok-2-billion-fine-addictive-features/",
+          "paywall": false,
+          "publishedAt": "2026-12-17T16:07:02.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1mh5p7a",
+      "section": "world",
+      "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "leanings": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Witnessing a Russia-Ukraine Prisoner Swap",
+          "url": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
+          "paywall": true,
+          "publishedAt": "2026-12-17T17:02:13.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-18T15:16:26.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "‘Torture is the norm’: Freed Ukrainian POWs reveal horrors endured behind Russian prison walls",
+          "url": "https://www.foxnews.com/world/torture-norm-freed-ukrainian-pows-expose-horrors-beyond-haunting-images-reveal",
+          "paywall": false,
+          "publishedAt": "2026-12-18T14:28:07.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1uzh3lx",
+      "section": "world",
+      "headline": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+          "paywall": false,
+          "publishedAt": "2026-12-17T10:22:33.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+          "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+          "paywall": true,
+          "publishedAt": "2026-12-18T02:06:54.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+          "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-18T07:05:36.000Z"
+        }
+      ]
+    },
+    {
+      "id": "19pj0rl",
+      "section": "world",
+      "headline": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-18T07:48:21.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Elizabeth Holmes seeks to overturn fraud conviction, claims prosecutors suppressed millions of files",
+          "url": "https://www.foxnews.com/us/elizabeth-holmes-seeks-overturn-fraud-conviction-claims-prosecutors-suppressed-millions-files",
+          "paywall": false,
+          "publishedAt": "2026-12-18T08:17:01.000Z"
+        }
+      ]
+    }
+  ],
+  "us": [
+    {
+      "id": "4s9k08",
+      "section": "us",
+      "headline": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+          "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+          "paywall": false,
+          "publishedAt": "2026-12-17T12:13:24.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Trump Faces a Festivus of Republican Grievances",
+          "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans.html",
+          "paywall": true,
+          "publishedAt": "2026-12-17T23:38:16.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-18T10:44:25.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Decoding Trump’s Epstein veto: Executive privilege or self-protection?",
+          "url": "https://thehill.com/opinion/white-house/6289375-trump-vetoes-epstein-transparency-act/",
+          "paywall": false,
+          "publishedAt": "2026-12-18T16:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "5xa5pt",
+      "section": "us",
+      "headline": "Senate passes $1.4 trillion farm bill delaying SNAP cuts until 2030",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+          "paywall": false,
+          "publishedAt": "2026-12-18T15:53:15.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Congress Clears First Long-Term Farm Bill in Nearly a Decade",
+          "url": "https://www.nytimes.com/2026/12/18/us/politics/senate-passes-farm-bill.html",
+          "paywall": true,
+          "publishedAt": "2026-12-18T16:16:42.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Senate passes $1.4 trillion farm bill delaying SNAP cuts until 2030",
+          "url": "https://thehill.com/homenews/senate/6288468-senate-passes-trillion-dollar-farm-bill/",
+          "paywall": false,
+          "publishedAt": "2026-12-18T15:48:14.000Z"
+        }
+      ]
+    },
+    {
+      "id": "2gpza4",
+      "section": "us",
+      "headline": "Bipartisan aviation safety bill heads to Trump’s desk",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "csm",
+          "name": "The Christian Science Monitor",
+          "leaning": "center",
+          "headline": "Bipartisan aviation safety bill heads to Trump’s desk",
+          "url": "https://www.csmonitor.com/USA/Politics/2026/1217/aviation-safety-bill-rotor-act?icid=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-17T13:40:37.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Farm bill heads to Trump’s desk after bipartisan Senate vote",
+          "url": "https://www.washingtonexaminer.com/news/senate/4839017/farm-bill-passes-senate-trump-2026/",
+          "paywall": false,
+          "publishedAt": "2026-12-18T16:07:48.000Z"
+        }
+      ]
+    },
+    {
+      "id": "18jlvq8",
+      "section": "us",
+      "headline": "DC seeks to slam brakes on Trump's construction projects",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "DC seeks to slam brakes on Trump's construction projects",
+          "url": "https://thehill.com/homenews/state-watch/6290319-dc-sues-block-trump-construction-projects/",
+          "paywall": false,
+          "publishedAt": "2026-12-18T15:13:55.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "DC attorney general sues to block New Year’s Eve vote on Trump construction projects",
+          "url": "https://www.washingtonexaminer.com/news/justice/4839115/dc-attorney-general-sues-block-new-years-eve-vote-trump-construction-projects/",
+          "paywall": false,
+          "publishedAt": "2026-12-18T13:35:43.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1th53up",
+      "section": "us",
+      "headline": "Luigi Mangione to receive federal sentence in UnitedHealthcare CEO death",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Luigi Mangione to receive federal sentence in UnitedHealthcare CEO death",
+          "url": "https://thehill.com/homenews/state-watch/6290308-luigi-mangione-to-receive-federal-sentence-in-unitedhealthcare-ceo-death/",
+          "paywall": false,
+          "publishedAt": "2026-12-18T14:54:26.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "Luigi Mangione faces federal sentencing in the fatal shooting of UnitedHealthcare CEO and more top headlines",
+          "url": "https://www.foxnews.com/us/luigi-mangione-faces-federal-sentencing-fatal-shooting-unitedhealthcare-ceo-more-top-headlines",
+          "paywall": false,
+          "publishedAt": "2026-12-18T12:42:01.000Z"
+        }
+      ]
+    }
+  ]
+}
