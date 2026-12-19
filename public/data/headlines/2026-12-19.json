@@ -1,0 +1,347 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T15:43:39.096Z",
+  "sources": [
+    {
+      "id": "npr",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "id": "nyt",
+      "ok": true,
+      "items": 54
+    },
+    {
+      "id": "economist",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "bbc",
+      "ok": true,
+      "items": 32
+    },
+    {
+      "id": "hill",
+      "ok": true,
+      "items": 17
+    },
+    {
+      "id": "csm",
+      "ok": true,
+      "items": 8
+    },
+    {
+      "id": "fox",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "id": "examiner",
+      "ok": true,
+      "items": 13
+    }
+  ],
+  "world": [
+    {
+      "id": "ipu4nc",
+      "section": "world",
+      "headline": "Britain's prime minister proposes abolishing the unelected House of Lords",
+      "leanings": [
+        "left",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "npr",
+          "name": "NPR",
+          "leaning": "left",
+          "headline": "Britain's prime minister proposes abolishing the unelected House of Lords",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+          "paywall": false,
+          "publishedAt": "2026-12-18T09:06:24.000Z"
+        },
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
+          "paywall": true,
+          "publishedAt": "2026-12-18T16:34:17.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Andy Burnham says ‘Britain can’t be a museum state’ as he defends idea to abolish House of Lords",
+          "url": "https://www.washingtonexaminer.com/news/world/4839133/andy-burnham-defends-idea-abolish-house-of-lords/",
+          "paywall": false,
+          "publishedAt": "2026-12-18T15:06:52.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1mh5p7a",
+      "section": "world",
+      "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-19T05:13:33.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "‘Torture is the norm:' Freed Ukrainian POWs reveal horrors endured behind Russian prison walls",
+          "url": "https://www.foxnews.com/world/torture-norm-freed-ukrainian-pows-expose-horrors-beyond-haunting-images-reveal",
+          "paywall": false,
+          "publishedAt": "2026-12-18T14:28:07.000Z"
+        }
+      ]
+    },
+    {
+      "id": "whirbq",
+      "section": "world",
+      "headline": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
+          "url": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
+          "paywall": true,
+          "publishedAt": "2026-12-19T03:25:47.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+          "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-18T21:18:24.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1bg733q",
+      "section": "world",
+      "headline": "Trump Says He Plans to Meet North Korea’s Kim Jong-un ‘Sometime Next Year’",
+      "leanings": [
+        "left",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Trump Says He Plans to Meet North Korea’s Kim Jong-un ‘Sometime Next Year’",
+          "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html",
+          "paywall": true,
+          "publishedAt": "2026-12-19T01:48:46.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Trump says he will meet with North Korea’s Kim Jong Un in 2027",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4840058/trump-to-meet-kim-jong-un-2027/",
+          "paywall": false,
+          "publishedAt": "2026-12-18T22:02:52.000Z"
+        }
+      ]
+    }
+  ],
+  "us": [
+    {
+      "id": "1cl7c5",
+      "section": "us",
+      "headline": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-19T00:12:39.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "US soldier who bet $400K on Maduro's capture found guilty of wire fraud",
+          "url": "https://thehill.com/regulation/court-battles/6292398-soldier-guilty-maduro-bet/",
+          "paywall": false,
+          "publishedAt": "2026-12-19T01:30:32.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "US soldier convicted of wire fraud after winning $400K on Polymarket bets on Maduro's ouster",
+          "url": "https://www.foxnews.com/us/us-soldier-convicted-wire-fraud-winning-400k-polymarket-bets-maduros-ouster",
+          "paywall": false,
+          "publishedAt": "2026-12-19T02:01:31.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Jury convicts US soldier for Polymarket insider trading on Maduro raid",
+          "url": "https://www.washingtonexaminer.com/news/crime/4840342/jury-convicts-us-soldier-polymarket-insider-trading-maduro-raid/",
+          "paywall": false,
+          "publishedAt": "2026-12-19T00:38:05.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1lmp3ga",
+      "section": "us",
+      "headline": "US says thousands of Somali refugees could be deported",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
+          "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html",
+          "paywall": true,
+          "publishedAt": "2026-12-19T04:05:07.000Z"
+        },
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "US says thousands of Somali refugees could be deported",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-19T07:27:23.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Rubio: Somali refugees lacking permanent residency eligible for deportation",
+          "url": "https://thehill.com/homenews/administration/6292565-trump-ends-somali-protections/",
+          "paywall": false,
+          "publishedAt": "2026-12-19T13:05:37.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1xzw5mm",
+      "section": "us",
+      "headline": "Oklahoma AG sues DOJ to release additional Epstein documents",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Oklahoma AG sues DOJ to release additional Epstein documents",
+          "url": "https://thehill.com/regulation/court-battles/6292579-oklahoma-sues-doj-epstein-files/",
+          "paywall": false,
+          "publishedAt": "2026-12-19T13:52:52.000Z"
+        },
+        {
+          "sourceId": "examiner",
+          "name": "Washington Examiner",
+          "leaning": "right",
+          "headline": "Oklahoma’s GOP attorney general sues DOJ over Epstein files",
+          "url": "https://www.washingtonexaminer.com/news/justice/4840441/oklahoma-gop-attorney-general-sues-doj-epstein-files/",
+          "paywall": false,
+          "publishedAt": "2026-12-19T04:31:10.000Z"
+        }
+      ]
+    },
+    {
+      "id": "14y15gw",
+      "section": "us",
+      "headline": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+      "leanings": [
+        "center",
+        "right"
+      ],
+      "outlets": [
+        {
+          "sourceId": "bbc",
+          "name": "BBC News",
+          "leaning": "center",
+          "headline": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+          "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+          "paywall": false,
+          "publishedAt": "2026-12-19T00:16:22.000Z"
+        },
+        {
+          "sourceId": "fox",
+          "name": "Fox News",
+          "leaning": "right",
+          "headline": "MICHAEL RUIZ: Slain CEO's brother delivers rebuke that makes killer Luigi Mangione scrap his sentencing speech",
+          "url": "https://www.foxnews.com/us/michael-ruiz-slain-ceos-brother-delivers-rebuke-makes-killer-luigi-mangione-scrap-sentencing-speech",
+          "paywall": false,
+          "publishedAt": "2026-12-19T11:00:01.000Z"
+        }
+      ]
+    },
+    {
+      "id": "3z6ugu",
+      "section": "us",
+      "headline": "Judge orders DOE to restore green funds to blue states",
+      "leanings": [
+        "left",
+        "center"
+      ],
+      "outlets": [
+        {
+          "sourceId": "nyt",
+          "name": "The New York Times",
+          "leaning": "left",
+          "headline": "Judge Orders Trump Administration to Restore Billions in Grants to Blue States",
+          "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+          "paywall": true,
+          "publishedAt": "2026-12-19T05:26:16.000Z"
+        },
+        {
+          "sourceId": "hill",
+          "name": "The Hill",
+          "leaning": "center",
+          "headline": "Judge orders DOE to restore green funds to blue states",
+          "url": "https://thehill.com/newsletters/energy-environment/6292309-judge-orders-doe-to-restore-green-funds-to-blue-states/",
+          "paywall": false,
+          "publishedAt": "2026-12-19T00:09:17.000Z"
+        }
+      ]
+    }
+  ]
+}
